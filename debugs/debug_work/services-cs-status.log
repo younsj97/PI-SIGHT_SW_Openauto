@@ -1,0 +1,394 @@
+● alsastaterestore.service - Crankshaft alsa state restore
+   Loaded: loaded (/etc/systemd/system/alsastaterestore.service; enabled; vendor preset: enabled)
+   Active: inactive (dead) since Sun 2022-09-11 21:50:21 GMT; 1min 39s ago
+ Main PID: 420 (code=exited, status=0/SUCCESS)
+
+Sep 11 21:50:21 CRANKSHAFT-NG sudo[503]: pam_unix(sudo:session): session closed for user root
+Sep 11 21:50:21 CRANKSHAFT-NG root[551]: CSMT-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:21 CRANKSHAFT-NG root[554]: CSMT-LOGGER: Alsa state restored
+Sep 11 21:50:21 CRANKSHAFT-NG root[557]: CSMT-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:21 CRANKSHAFT-NG root[558]: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:21 CRANKSHAFT-NG root[560]: SERV-LOGGER: Caller: /usr/local/bin/crankshaft
+Sep 11 21:50:21 CRANKSHAFT-NG root[561]: SERV-LOGGER: Alsa state restored
+Sep 11 21:50:21 CRANKSHAFT-NG root[562]: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: alsastaterestore.service: Succeeded.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Crankshaft alsa state restore.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● btautopair.service - Crankshaft Bluetooth Auto Pairing Service
+   Loaded: loaded (/etc/systemd/system/btautopair.service; enabled; vendor preset: enabled)
+   Active: active (running) since Sun 2022-09-11 21:50:54 GMT; 1min 6s ago
+ Main PID: 5514 (service_btautop)
+    Tasks: 1 (limit: 871)
+   CGroup: /system.slice/btautopair.service
+           └─5514 /usr/bin/python3 /opt/crankshaft/service_btautopair.py
+
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Started Crankshaft Bluetooth Auto Pairing Service.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● btdevicedetect.service - Crankshaft Bluetooth Device Detect Service
+   Loaded: loaded (/etc/systemd/system/btdevicedetect.service; enabled; vendor preset: enabled)
+   Active: active (exited) since Sun 2022-09-11 21:50:54 GMT; 1min 6s ago
+ Main PID: 5516 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 871)
+   CGroup: /system.slice/btdevicedetect.service
+
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Started Crankshaft Bluetooth Device Detect Service.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● btrestore.service - Crankshaft Bluetooth Pairing Restore Service
+   Loaded: loaded (/etc/systemd/system/btrestore.service; enabled; vendor preset: enabled)
+   Active: active (exited) since Sun 2022-09-11 21:50:21 GMT; 1min 40s ago
+ Main PID: 339 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 871)
+   CGroup: /system.slice/btrestore.service
+
+Sep 11 21:50:20 CRANKSHAFT-NG systemd[1]: Starting Crankshaft Bluetooth Pairing Restore Service...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Crankshaft Bluetooth Pairing Restore Service.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● crankshaft.service - Crankshaft Startup Service
+   Loaded: loaded (/etc/systemd/system/crankshaft.service; enabled; vendor preset: enabled)
+   Active: active (exited) since Sun 2022-09-11 21:50:24 GMT; 1min 36s ago
+ Main PID: 990 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 871)
+   CGroup: /system.slice/crankshaft.service
+
+Sep 11 21:50:24 CRANKSHAFT-NG systemd[1]: Starting Crankshaft Startup Service...
+Sep 11 21:50:24 CRANKSHAFT-NG root[1061]: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:24 CRANKSHAFT-NG root[1070]: SERV-LOGGER: Caller: /opt/crankshaft/service_crankshaft.sh
+Sep 11 21:50:24 CRANKSHAFT-NG root[1084]: SERV-LOGGER: Set user permissions /tmp/xxx
+Sep 11 21:50:24 CRANKSHAFT-NG systemd[1]: Started Crankshaft Startup Service.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● csng-bluetooth.service - Crankshaft Bluetooth Service
+   Loaded: loaded (/etc/systemd/system/csng-bluetooth.service; enabled; vendor preset: enabled)
+   Active: active (exited) since Sun 2022-09-11 21:50:54 GMT; 1min 6s ago
+ Main PID: 5491 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 871)
+   CGroup: /system.slice/csng-bluetooth.service
+
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Starting Crankshaft Bluetooth Service...
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Started Crankshaft Bluetooth Service.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● custombrightness.service - Crankshaft Custom Brightness Exec Service
+   Loaded: loaded (/etc/systemd/system/custombrightness.service; enabled; vendor preset: enabled)
+   Active: active (exited) since Sun 2022-09-11 21:50:23 GMT; 1min 38s ago
+ Main PID: 737 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 871)
+   CGroup: /system.slice/custombrightness.service
+
+Sep 11 21:50:23 CRANKSHAFT-NG systemd[1]: Started Crankshaft Custom Brightness Exec Service.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● daymode.service - Crankshaft Day Mode Service
+   Loaded: loaded (/etc/systemd/system/daymode.service; static; vendor preset: enabled)
+   Active: inactive (dead)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● debugmode.service - Crankshaft Debug Mode Service
+   Loaded: loaded (/etc/systemd/system/debugmode.service; enabled; vendor preset: enabled)
+   Active: active (exited) since Sun 2022-09-11 21:50:23 GMT; 1min 38s ago
+ Main PID: 702 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 871)
+   CGroup: /system.slice/debugmode.service
+
+Sep 11 21:50:23 CRANKSHAFT-NG systemd[1]: Started Crankshaft Debug Mode Service.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● devmode.service - Crankshaft Dev Mode Service
+   Loaded: loaded (/etc/systemd/system/devmode.service; enabled; vendor preset: enabled)
+   Active: active (exited) since Sun 2022-09-11 21:50:24 GMT; 1min 37s ago
+ Main PID: 707 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 871)
+   CGroup: /system.slice/devmode.service
+
+Sep 11 21:50:23 CRANKSHAFT-NG sudo[836]:     root : TTY=unknown ; PWD=/ ; USER=root ; COMMAND=/usr/bin/chmod 666 /tmp/coverextractor.log
+Sep 11 21:50:23 CRANKSHAFT-NG sudo[836]: pam_unix(sudo:session): session opened for user root by (uid=0)
+Sep 11 21:50:23 CRANKSHAFT-NG sudo[836]: pam_unix(sudo:session): session closed for user root
+Sep 11 21:50:23 CRANKSHAFT-NG root[845]: SERV-LOGGER: Caller: /opt/crankshaft/service_devmode.sh
+Sep 11 21:50:23 CRANKSHAFT-NG root[850]: SERV-LOGGER: Show Cursor
+Sep 11 21:50:23 CRANKSHAFT-NG root[852]: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:23 CRANKSHAFT-NG sudo[851]:     root : TTY=unknown ; PWD=/ ; USER=root ; COMMAND=/usr/bin/rmdir /media/MYMEDIA/.tmp
+Sep 11 21:50:23 CRANKSHAFT-NG sudo[851]: pam_unix(sudo:session): session opened for user root by (uid=0)
+Sep 11 21:50:24 CRANKSHAFT-NG sudo[851]: pam_unix(sudo:session): session closed for user root
+Sep 11 21:50:24 CRANKSHAFT-NG systemd[1]: Started Crankshaft Dev Mode Service.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● display.service - Crankshaft Display Service
+   Loaded: loaded (/etc/systemd/system/display.service; enabled; vendor preset: enabled)
+   Active: active (exited) since Sun 2022-09-11 21:50:21 GMT; 1min 40s ago
+ Main PID: 504 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 871)
+   CGroup: /system.slice/display.service
+
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Crankshaft Display Service.
+Sep 11 21:50:22 CRANKSHAFT-NG root[583]: CSMT-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:22 CRANKSHAFT-NG root[586]: CSMT-LOGGER: No device brightness file present
+Sep 11 21:50:22 CRANKSHAFT-NG root[590]: CSMT-LOGGER: --------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● gpio2kbd.service - Crankshaft GPIO to keyboard mapper
+   Loaded: loaded (/etc/systemd/system/gpio2kbd.service; enabled; vendor preset: enabled)
+   Active: active (running) since Sun 2022-09-11 21:50:23 GMT; 1min 38s ago
+ Main PID: 696 (gpio2kbd)
+    Tasks: 1 (limit: 871)
+   CGroup: /system.slice/gpio2kbd.service
+           └─696 /opt/crankshaft/gpio2kbd /boot/crankshaft/gpio2kbd.cfg
+
+Sep 11 21:50:23 CRANKSHAFT-NG systemd[1]: Started Crankshaft GPIO to keyboard mapper.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● gpiotrigger.service - Crankshaft GPIO Trigger Service
+   Loaded: loaded (/etc/systemd/system/gpiotrigger.service; enabled; vendor preset: enabled)
+   Active: active (exited) since Sun 2022-09-11 21:50:23 GMT; 1min 38s ago
+ Main PID: 742 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 871)
+   CGroup: /system.slice/gpiotrigger.service
+
+Sep 11 21:50:23 CRANKSHAFT-NG systemd[1]: Started Crankshaft GPIO Trigger Service.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● hotspot-monitor.service - Crankshaft Wifi Hotspot Monitor Service
+   Loaded: loaded (/etc/systemd/system/hotspot-monitor.service; disabled; vendor preset: enabled)
+   Active: active (running) since Sun 2022-09-11 21:50:55 GMT; 1min 6s ago
+ Main PID: 5598 (hostapd_cli)
+    Tasks: 1 (limit: 871)
+   CGroup: /system.slice/hotspot-monitor.service
+           └─5598 /usr/sbin/hostapd_cli -a /opt/crankshaft/service_hostapdchange.sh
+
+Sep 11 21:51:19 CRANKSHAFT-NG root[9818]: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:51:19 CRANKSHAFT-NG root[9819]: SERV-LOGGER: Caller: /opt/crankshaft/service_hostapdchange.sh
+Sep 11 21:51:19 CRANKSHAFT-NG root[9820]: SERV-LOGGER: IP added to recent list: 192.168.254.14
+Sep 11 21:51:19 CRANKSHAFT-NG root[9821]: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:51:19 CRANKSHAFT-NG sudo[9822]:     root : TTY=unknown ; PWD=/ ; USER=root ; COMMAND=/usr/bin/sh -c echo "192.168.254.14" >> /tmp/temp_recent_list
+Sep 11 21:51:19 CRANKSHAFT-NG sudo[9822]: pam_unix(sudo:session): session opened for user root by (uid=0)
+Sep 11 21:51:19 CRANKSHAFT-NG sudo[9822]: pam_unix(sudo:session): session closed for user root
+Sep 11 21:51:19 CRANKSHAFT-NG sudo[9829]:     root : TTY=unknown ; PWD=/ ; USER=root ; COMMAND=/usr/bin/chmod 666 /tmp/openauto_wifi_recent.ini
+Sep 11 21:51:19 CRANKSHAFT-NG sudo[9829]: pam_unix(sudo:session): session opened for user root by (uid=0)
+Sep 11 21:51:19 CRANKSHAFT-NG sudo[9829]: pam_unix(sudo:session): session closed for user root
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● hotspot.service - Crankshaft Wifi Hotspot Service
+   Loaded: loaded (/etc/systemd/system/hotspot.service; enabled; vendor preset: enabled)
+   Active: inactive (dead) since Sun 2022-09-11 21:50:55 GMT; 1min 6s ago
+ Main PID: 740 (code=exited, status=0/SUCCESS)
+
+Sep 11 21:50:55 CRANKSHAFT-NG sudo[5628]:     root : TTY=unknown ; PWD=/ ; USER=root ; COMMAND=/usr/bin/sh -c echo CRANKSHAFT-NG > /tmp/wifi_ssid
+Sep 11 21:50:55 CRANKSHAFT-NG sudo[5628]: pam_unix(sudo:session): session opened for user root by (uid=0)
+Sep 11 21:50:55 CRANKSHAFT-NG sudo[5628]: pam_unix(sudo:session): session closed for user root
+Sep 11 21:50:55 CRANKSHAFT-NG sudo[5631]:     root : TTY=unknown ; PWD=/ ; USER=root ; COMMAND=/usr/bin/sh -c echo "eth0" > /tmp/gateway_wlan0
+Sep 11 21:50:55 CRANKSHAFT-NG sudo[5631]: pam_unix(sudo:session): session opened for user root by (uid=0)
+Sep 11 21:50:55 CRANKSHAFT-NG sudo[5631]: pam_unix(sudo:session): session closed for user root
+Sep 11 21:50:55 CRANKSHAFT-NG sudo[5633]:     root : TTY=unknown ; PWD=/ ; USER=root ; COMMAND=/usr/bin/rm /tmp/mode_change_progress
+Sep 11 21:50:55 CRANKSHAFT-NG sudo[5633]: pam_unix(sudo:session): session opened for user root by (uid=0)
+Sep 11 21:50:55 CRANKSHAFT-NG sudo[5633]: pam_unix(sudo:session): session closed for user root
+Sep 11 21:50:55 CRANKSHAFT-NG systemd[1]: hotspot.service: Succeeded.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● i2ccheck.service - Crankshaft I2C Check Service
+   Loaded: loaded (/etc/systemd/system/i2ccheck.service; enabled; vendor preset: enabled)
+   Active: active (exited) since Sun 2022-09-11 21:50:24 GMT; 1min 38s ago
+ Main PID: 866 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 871)
+   CGroup: /system.slice/i2ccheck.service
+
+Sep 11 21:50:24 CRANKSHAFT-NG systemd[1]: Started Crankshaft I2C Check Service.
+Sep 11 21:50:24 CRANKSHAFT-NG root[923]: SERV-LOGGER: Caller: /opt/crankshaft/service_i2ccheck.sh
+Sep 11 21:50:24 CRANKSHAFT-NG root[930]: SERV-LOGGER: --------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● lightsensor.service - Crankshaft Lightsensor Service
+   Loaded: loaded (/etc/systemd/system/lightsensor.service; enabled; vendor preset: enabled)
+   Active: inactive (dead)
+Condition: start condition failed at Sun 2022-09-11 21:50:54 GMT; 1min 7s ago
+
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Condition check resulted in Crankshaft Lightsensor Service being skipped.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● nightmode.service - Crankshaft Night Mode Service
+   Loaded: loaded (/etc/systemd/system/nightmode.service; static; vendor preset: enabled)
+   Active: inactive (dead) since Sun 2022-09-11 21:52:01 GMT; 1s ago
+  Process: 18571 ExecStart=/opt/crankshaft/service_daynight.sh night & (code=exited, status=0/SUCCESS)
+ Main PID: 18571 (code=exited, status=0/SUCCESS)
+
+Sep 11 21:52:00 CRANKSHAFT-NG systemd[1]: Started Crankshaft Night Mode Service.
+Sep 11 21:52:01 CRANKSHAFT-NG systemd[1]: nightmode.service: Succeeded.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● openauto.service - Crankshaft Android Auto Headunit
+   Loaded: loaded (/etc/systemd/system/openauto.service; enabled; vendor preset: enabled)
+   Active: active (running) since Sun 2022-09-11 21:50:25 GMT; 1min 37s ago
+ Main PID: 1482 (service_openaut)
+    Tasks: 40 (limit: 871)
+   CGroup: /system.slice/openauto.service
+           ├─ 1482 /bin/bash /opt/crankshaft/service_openauto.sh
+           ├─ 3534 xinit
+           ├─ 3541 /usr/lib/xorg/Xorg :0
+           ├─ 5399 autoapp --platform xcb
+           ├─14921 /bin/bash /usr/local/bin/crankshaft debuglog
+           ├─18635 sudo systemctl status openauto.service
+           └─18636 systemctl status openauto.service
+
+Sep 11 21:52:02 CRANKSHAFT-NG sudo[18629]: pam_unix(sudo:session): session opened for user root by (uid=0)
+Sep 11 21:52:02 CRANKSHAFT-NG sudo[18629]: pam_unix(sudo:session): session closed for user root
+Sep 11 21:52:02 CRANKSHAFT-NG sudo[18631]:       pi : TTY=unknown ; PWD=/home/pi ; USER=root ; COMMAND=/usr/bin/systemctl status lightsensor.service
+Sep 11 21:52:02 CRANKSHAFT-NG sudo[18631]: pam_unix(sudo:session): session opened for user root by (uid=0)
+Sep 11 21:52:02 CRANKSHAFT-NG sudo[18631]: pam_unix(sudo:session): session closed for user root
+Sep 11 21:52:02 CRANKSHAFT-NG sudo[18633]:       pi : TTY=unknown ; PWD=/home/pi ; USER=root ; COMMAND=/usr/bin/systemctl status nightmode.service
+Sep 11 21:52:02 CRANKSHAFT-NG sudo[18633]: pam_unix(sudo:session): session opened for user root by (uid=0)
+Sep 11 21:52:02 CRANKSHAFT-NG sudo[18633]: pam_unix(sudo:session): session closed for user root
+Sep 11 21:52:02 CRANKSHAFT-NG sudo[18635]:       pi : TTY=unknown ; PWD=/home/pi ; USER=root ; COMMAND=/usr/bin/systemctl status openauto.service
+Sep 11 21:52:02 CRANKSHAFT-NG sudo[18635]: pam_unix(sudo:session): session opened for user root by (uid=0)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● pulseaudio.service - Crankshaft PulseAudio system server
+   Loaded: loaded (/etc/systemd/system/pulseaudio.service; enabled; vendor preset: enabled)
+   Active: active (running) since Sun 2022-09-11 21:50:23 GMT; 1min 39s ago
+ Main PID: 697 (pulseaudio)
+    Tasks: 2 (limit: 871)
+   CGroup: /system.slice/pulseaudio.service
+           └─697 /usr/bin/pulseaudio --daemonize=no --system --disable-shm --disallow-exit --log-target=journal
+
+Sep 11 21:50:23 CRANKSHAFT-NG systemd[1]: Started Crankshaft PulseAudio system server.
+Sep 11 21:50:23 CRANKSHAFT-NG pulseaudio[697]: Running in system mode, but --disallow-module-loading not set.
+Sep 11 21:50:23 CRANKSHAFT-NG pulseaudio[697]: Running in system mode, forcibly disabling exit idle time.
+Sep 11 21:50:23 CRANKSHAFT-NG pulseaudio[697]: OK, so you are running PA in system mode. Please make sure that you actually do want to do that.
+Sep 11 21:50:23 CRANKSHAFT-NG pulseaudio[697]: Please read http://www.freedesktop.org/wiki/Software/PulseAudio/Documentation/User/WhatIsWrongWithSystemWide/ for an explanation why system mode is usually a bad idea.
+Sep 11 21:50:23 CRANKSHAFT-NG pulseaudio[697]: GetManagedObjects() failed: org.freedesktop.systemd1.NoSuchUnit: Unit dbus-org.bluez.service not found.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● regensshkeys.service - Crankshaft Regenerate SSH host keys Service
+   Loaded: loaded (/etc/systemd/system/regensshkeys.service; disabled; vendor preset: enabled)
+   Active: inactive (dead)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● tap2wake.service - Crankshaft Tap2Wake Service
+   Loaded: loaded (/etc/systemd/system/tap2wake.service; enabled; vendor preset: enabled)
+   Active: active (exited) since Sun 2022-09-11 21:51:47 GMT; 14s ago
+ Main PID: 13984 (code=exited, status=0/SUCCESS)
+    Tasks: 33 (limit: 871)
+   CGroup: /system.slice/tap2wake.service
+           ├─13999 evtest /dev/input/event0
+           ├─14000 /bin/bash /opt/crankshaft/service_tap2wake.sh
+           ├─14001 evtest /dev/input/event1
+           ├─14002 /bin/bash /opt/crankshaft/service_tap2wake.sh
+           ├─14003 evtest /dev/input/event2
+           ├─14004 /bin/bash /opt/crankshaft/service_tap2wake.sh
+           ├─14005 evtest /dev/input/event3
+           ├─14006 /bin/bash /opt/crankshaft/service_tap2wake.sh
+           ├─14008 evtest /dev/input/event4
+           ├─14010 /bin/bash /opt/crankshaft/service_tap2wake.sh
+           ├─14012 evtest /dev/input/event6
+           ├─14014 /bin/bash /opt/crankshaft/service_tap2wake.sh
+           ├─14017 evtest /dev/input/event7
+           ├─14018 /bin/bash /opt/crankshaft/service_tap2wake.sh
+           ├─14019 evtest /dev/input/event8 rfkill
+           ├─14020 /bin/bash /opt/crankshaft/service_tap2wake.sh
+           ├─14022 evtest /dev/input/event9
+           ├─14023 /bin/bash /opt/crankshaft/service_tap2wake.sh
+           ├─14024 evtest /dev/input/event10
+           ├─14026 /bin/bash /opt/crankshaft/service_tap2wake.sh
+           ├─14045 evtest /dev/input/event11
+           ├─14048 /bin/bash /opt/crankshaft/service_tap2wake.sh
+           ├─14049 evtest /dev/input/event12
+           ├─14050 /bin/bash /opt/crankshaft/service_tap2wake.sh
+           ├─14051 evtest /dev/input/event13
+           ├─14067 /bin/bash /opt/crankshaft/service_tap2wake.sh
+           ├─14068 evtest /dev/input/event14
+           ├─14083 /bin/bash /opt/crankshaft/service_tap2wake.sh
+           ├─14085 evtest /dev/input/event5
+           ├─14086 /bin/bash /opt/crankshaft/service_tap2wake.sh
+           ├─14107 evtest /dev/input/event15
+           ├─14109 /bin/bash /opt/crankshaft/service_tap2wake.sh
+           └─14997 sleep 15
+
+Sep 11 21:51:47 CRANKSHAFT-NG systemd[1]: Starting Crankshaft Tap2Wake Service...
+Sep 11 21:51:47 CRANKSHAFT-NG systemd[1]: Started Crankshaft Tap2Wake Service.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● timerstart.service - Crankshaft Timers Startup Service
+   Loaded: loaded (/etc/systemd/system/timerstart.service; enabled; vendor preset: enabled)
+   Active: active (exited) since Sun 2022-09-11 21:50:24 GMT; 1min 38s ago
+ Main PID: 868 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 871)
+   CGroup: /system.slice/timerstart.service
+
+Sep 11 21:50:24 CRANKSHAFT-NG systemd[1]: Started Crankshaft Timers Startup Service.
+Sep 11 21:50:24 CRANKSHAFT-NG root[912]: SERV-LOGGER: Caller: /opt/crankshaft/service_timerstart.sh
+Sep 11 21:50:24 CRANKSHAFT-NG root[917]: SERV-LOGGER: Skip starting  timers
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● update.service - Crankshaft Update Service
+   Loaded: loaded (/etc/systemd/system/update.service; disabled; vendor preset: enabled)
+   Active: inactive (dead)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● usbdetect.service - Crankshaft USB Detect Service
+   Loaded: loaded (/etc/systemd/system/usbdetect.service; enabled; vendor preset: enabled)
+   Active: active (exited) since Sun 2022-09-11 21:50:23 GMT; 1min 39s ago
+ Main PID: 505 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 871)
+   CGroup: /system.slice/usbdetect.service
+
+Sep 11 21:50:22 CRANKSHAFT-NG root[678]: CSMT-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:22 CRANKSHAFT-NG root[679]: CSMT-LOGGER: Before: read-write
+Sep 11 21:50:22 CRANKSHAFT-NG root[680]: CSMT-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:22 CRANKSHAFT-NG sudo[681]:     root : TTY=tty3 ; PWD=/ ; USER=root ; COMMAND=/usr/bin/mount -o remount,ro /
+Sep 11 21:50:22 CRANKSHAFT-NG sudo[681]: pam_unix(sudo:session): session opened for user root by (uid=0)
+Sep 11 21:50:22 CRANKSHAFT-NG sudo[681]: pam_unix(sudo:session): session closed for user root
+Sep 11 21:50:23 CRANKSHAFT-NG root[692]: CSMT-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:23 CRANKSHAFT-NG root[693]: CSMT-LOGGER: After : read-only
+Sep 11 21:50:23 CRANKSHAFT-NG root[694]: CSMT-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:23 CRANKSHAFT-NG systemd[1]: Started Crankshaft USB Detect Service.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● user_startup.service - Crankshaft User startup Service
+   Loaded: loaded (/etc/systemd/system/user_startup.service; enabled; vendor preset: enabled)
+   Active: active (exited) since Sun 2022-09-11 21:50:25 GMT; 1min 37s ago
+ Main PID: 1164 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 871)
+   CGroup: /system.slice/user_startup.service
+
+Sep 11 21:50:24 CRANKSHAFT-NG systemd[1]: Starting Crankshaft User startup Service...
+Sep 11 21:50:24 CRANKSHAFT-NG pi[1236]: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:24 CRANKSHAFT-NG pi[1243]: SERV-LOGGER: Caller: /opt/crankshaft/service_user_startup.sh
+Sep 11 21:50:24 CRANKSHAFT-NG pi[1247]: SERV-LOGGER: User bash script starting...
+Sep 11 21:50:25 CRANKSHAFT-NG pi[1274]: SERV-LOGGER: User python script starting...
+Sep 11 21:50:25 CRANKSHAFT-NG pi[1284]: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:25 CRANKSHAFT-NG systemd[1]: Started Crankshaft User startup Service.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● wpa-monitor.service - Crankshaft Wifi Monitor Service
+   Loaded: loaded (/etc/systemd/system/wpa-monitor.service; enabled; vendor preset: enabled)
+   Active: inactive (dead)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------

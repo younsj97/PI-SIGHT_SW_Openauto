@@ -1,0 +1,26 @@
+Sep 11 21:50:54 dnsmasq[5525]: started, version 2.80 cachesize 150
+Sep 11 21:50:54 dnsmasq[5525]: compile time options: IPv6 GNU-getopt DBus i18n IDN DHCP DHCPv6 no-Lua TFTP conntrack ipset auth DNSSEC loop-detect inotify dumpfile
+Sep 11 21:50:54 dnsmasq[5525]: warning: ignoring resolv-file flag because no-resolv is set
+Sep 11 21:50:54 dnsmasq[5525]: warning: no upstream servers configured
+Sep 11 21:50:54 dnsmasq-dhcp[5525]: DHCP, IP range 192.168.254.2 -- 192.168.254.14, lease time 2h
+Sep 11 21:50:54 dnsmasq[5525]: cleared cache
+Sep 11 21:51:14 dnsmasq-dhcp[5525]: 3959599740 available DHCP range: 192.168.254.2 -- 192.168.254.14
+Sep 11 21:51:14 dnsmasq-dhcp[5525]: 3959599740 vendor class: android-dhcp-17
+Sep 11 21:51:14 dnsmasq-dhcp[5525]: 3959599740 client provides name: YSJ-Galaxy-S24
+Sep 11 21:51:14 dnsmasq-dhcp[5525]: 3959599740 DHCPREQUEST(wlan0) 192.168.254.14 aa:9c:b7:2f:c8:42 
+Sep 11 21:51:14 dnsmasq-dhcp[5525]: 3959599740 tags: wlan0
+Sep 11 21:51:14 dnsmasq-dhcp[5525]: 3959599740 DHCPACK(wlan0) 192.168.254.14 aa:9c:b7:2f:c8:42 YSJ-Galaxy-S24
+Sep 11 21:51:14 dnsmasq-dhcp[5525]: 3959599740 requested options: 1:netmask, 3:router, 6:dns-server, 15:domain-name, 
+Sep 11 21:51:14 dnsmasq-dhcp[5525]: 3959599740 requested options: 26:mtu, 28:broadcast, 51:lease-time, 58:T1, 
+Sep 11 21:51:14 dnsmasq-dhcp[5525]: 3959599740 requested options: 59:T2, 43:vendor-encap, 114, 108
+Sep 11 21:51:14 dnsmasq-dhcp[5525]: 3959599740 next server: 192.168.254.1
+Sep 11 21:51:14 dnsmasq-dhcp[5525]: 3959599740 sent size:  1 option: 53 message-type  5
+Sep 11 21:51:14 dnsmasq-dhcp[5525]: 3959599740 sent size:  4 option: 54 server-identifier  192.168.254.1
+Sep 11 21:51:14 dnsmasq-dhcp[5525]: 3959599740 sent size:  4 option: 51 lease-time  2h
+Sep 11 21:51:14 dnsmasq-dhcp[5525]: 3959599740 sent size:  4 option: 58 T1  1h
+Sep 11 21:51:14 dnsmasq-dhcp[5525]: 3959599740 sent size:  4 option: 59 T2  1h45m
+Sep 11 21:51:14 dnsmasq-dhcp[5525]: 3959599740 sent size:  4 option: 28 broadcast  192.168.254.15
+Sep 11 21:51:14 dnsmasq-dhcp[5525]: 3959599740 sent size: 10 option: 15 domain-name  CARNETWORK
+Sep 11 21:51:14 dnsmasq-dhcp[5525]: 3959599740 sent size:  4 option:  3 router  192.168.254.1
+Sep 11 21:51:14 dnsmasq-dhcp[5525]: 3959599740 sent size:  8 option:  6 dns-server  8.8.8.8, 8.8.4.4
+Sep 11 21:51:14 dnsmasq-dhcp[5525]: 3959599740 sent size:  4 option:  1 netmask  255.255.255.240

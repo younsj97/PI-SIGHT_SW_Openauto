@@ -1,0 +1,86 @@
+Dec 29 15:54:18 dnsmasq[1319]: started, version 2.80 cachesize 150
+Dec 29 15:54:18 dnsmasq[1319]: compile time options: IPv6 GNU-getopt DBus i18n IDN DHCP DHCPv6 no-Lua TFTP conntrack ipset auth DNSSEC loop-detect inotify dumpfile
+Dec 29 15:54:18 dnsmasq[1319]: warning: ignoring resolv-file flag because no-resolv is set
+Dec 29 15:54:18 dnsmasq[1319]: warning: no upstream servers configured
+Dec 29 15:54:18 dnsmasq-dhcp[1319]: DHCP, IP range 192.168.254.2 -- 192.168.254.14, lease time 2h
+Dec 29 15:54:18 dnsmasq[1319]: cleared cache
+Dec 29 15:54:50 dnsmasq-dhcp[1319]: 55028575 available DHCP range: 192.168.254.2 -- 192.168.254.14
+Dec 29 15:54:50 dnsmasq-dhcp[1319]: 55028575 vendor class: android-dhcp-17
+Dec 29 15:54:50 dnsmasq-dhcp[1319]: 55028575 client provides name: YSJ-Galaxy-S24
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 DHCPDISCOVER(wlan0) ea:ca:41:10:45:0a 
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 tags: wlan0
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 DHCPOFFER(wlan0) 192.168.254.10 ea:ca:41:10:45:0a 
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 requested options: 1:netmask, 3:router, 6:dns-server, 15:domain-name, 
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 requested options: 26:mtu, 28:broadcast, 51:lease-time, 58:T1, 
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 requested options: 59:T2, 43:vendor-encap, 114, 108
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 next server: 192.168.254.1
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  1 option: 53 message-type  2
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option: 54 server-identifier  192.168.254.1
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option: 51 lease-time  2h
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option: 58 T1  1h
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option: 59 T2  1h45m
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option: 28 broadcast  192.168.254.15
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size: 10 option: 15 domain-name  CARNETWORK
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option:  3 router  192.168.254.1
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  8 option:  6 dns-server  8.8.8.8, 8.8.4.4
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option:  1 netmask  255.255.255.240
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 available DHCP range: 192.168.254.2 -- 192.168.254.14
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 vendor class: android-dhcp-17
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 client provides name: YSJ-Galaxy-S24
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 DHCPDISCOVER(wlan0) ea:ca:41:10:45:0a 
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 tags: wlan0
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 DHCPOFFER(wlan0) 192.168.254.10 ea:ca:41:10:45:0a 
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 requested options: 1:netmask, 3:router, 6:dns-server, 15:domain-name, 
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 requested options: 26:mtu, 28:broadcast, 51:lease-time, 58:T1, 
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 requested options: 59:T2, 43:vendor-encap, 114, 108
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 next server: 192.168.254.1
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  1 option: 53 message-type  2
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option: 54 server-identifier  192.168.254.1
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option: 51 lease-time  2h
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option: 58 T1  1h
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option: 59 T2  1h45m
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option: 28 broadcast  192.168.254.15
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size: 10 option: 15 domain-name  CARNETWORK
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option:  3 router  192.168.254.1
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  8 option:  6 dns-server  8.8.8.8, 8.8.4.4
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option:  1 netmask  255.255.255.240
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 available DHCP range: 192.168.254.2 -- 192.168.254.14
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 vendor class: android-dhcp-17
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 client provides name: YSJ-Galaxy-S24
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 DHCPDISCOVER(wlan0) ea:ca:41:10:45:0a 
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 tags: wlan0
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 DHCPOFFER(wlan0) 192.168.254.10 ea:ca:41:10:45:0a 
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 requested options: 1:netmask, 3:router, 6:dns-server, 15:domain-name, 
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 requested options: 26:mtu, 28:broadcast, 51:lease-time, 58:T1, 
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 requested options: 59:T2, 43:vendor-encap, 114, 108
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 next server: 192.168.254.1
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  1 option: 53 message-type  2
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option: 54 server-identifier  192.168.254.1
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option: 51 lease-time  2h
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option: 58 T1  1h
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option: 59 T2  1h45m
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option: 28 broadcast  192.168.254.15
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size: 10 option: 15 domain-name  CARNETWORK
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option:  3 router  192.168.254.1
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  8 option:  6 dns-server  8.8.8.8, 8.8.4.4
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option:  1 netmask  255.255.255.240
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 available DHCP range: 192.168.254.2 -- 192.168.254.14
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 vendor class: android-dhcp-17
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 client provides name: YSJ-Galaxy-S24
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 DHCPREQUEST(wlan0) 192.168.254.10 ea:ca:41:10:45:0a 
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 tags: wlan0
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 DHCPACK(wlan0) 192.168.254.10 ea:ca:41:10:45:0a YSJ-Galaxy-S24
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 requested options: 1:netmask, 3:router, 6:dns-server, 15:domain-name, 
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 requested options: 26:mtu, 28:broadcast, 51:lease-time, 58:T1, 
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 requested options: 59:T2, 43:vendor-encap, 114, 108
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 next server: 192.168.254.1
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  1 option: 53 message-type  5
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option: 54 server-identifier  192.168.254.1
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option: 51 lease-time  2h
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option: 58 T1  1h
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option: 59 T2  1h45m
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option: 28 broadcast  192.168.254.15
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size: 10 option: 15 domain-name  CARNETWORK
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option:  3 router  192.168.254.1
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  8 option:  6 dns-server  8.8.8.8, 8.8.4.4
+Dec 29 15:54:53 dnsmasq-dhcp[1319]: 55028575 sent size:  4 option:  1 netmask  255.255.255.240

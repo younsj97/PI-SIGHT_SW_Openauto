@@ -1,0 +1,448 @@
+Sep 11 21:50:21 CRANKSHAFT-NG systemd-modules-load[110]: Inserted module 'i2c_dev'
+Sep 11 21:50:21 CRANKSHAFT-NG systemd-sysctl[118]: Couldn't write '10' to 'kernel-panic', ignoring: No such file or directory
+Sep 11 21:50:21 CRANKSHAFT-NG fake-hwclock[112]: Sun 11 Sep 21:50:18 UTC 2022
+Sep 11 21:50:21 CRANKSHAFT-NG systemd-fsck[134]: e2fsck 1.44.5 (15-Dec-2018)
+Sep 11 21:50:21 CRANKSHAFT-NG systemd-fsck[134]: Superblock last mount time is in the future.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd-fsck[134]: #011(by less than a day, probably due to the hardware clock being incorrectly set)
+Sep 11 21:50:21 CRANKSHAFT-NG systemd-fsck[134]: rootfs: clean, 117803/1929536 files, 742028/7725184 blocks
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started File System Check on Root Device.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting Remount Root and Kernel File Systems...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Remount Root and Kernel File Systems.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting Load/Save Random Seed...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting Create System Users...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Condition check resulted in Rebuild Hardware Database being skipped.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started udev Coldplug all Devices.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting Helper to synchronize boot up for ifupdown...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Load/Save Random Seed.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Helper to synchronize boot up for ifupdown.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Create System Users.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting Create Static Device Nodes in /dev...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Set the console keyboard layout.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Create Static Device Nodes in /dev.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Reached target Local File Systems (Pre).
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounting /var/lib/samba...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounting /var/tmp...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounting /media/MYMEDIA...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounting /var/lib/alsa...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounting /media/USBDRIVES...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounting /var/lib/dbus...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: var-log.mount: Directory /var/log to mount over is not empty, mounting anyway.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounting /var/log...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounting /var/cache/samba...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounting /var/lib/dhcpcd5...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounting /var/lib/dhcp...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounting /var/lib/pulse...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: tmp.mount: Directory /tmp to mount over is not empty, mounting anyway.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounting /tmp...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: var-spool.mount: Directory /var/spool to mount over is not empty, mounting anyway.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounting /var/spool...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting udev Kernel Device Manager...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounted /var/lib/samba.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounted /var/tmp.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounted /media/MYMEDIA.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounted /var/lib/alsa.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounted /media/USBDRIVES.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounted /var/lib/dbus.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounted /var/log.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounted /var/cache/samba.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounted /var/lib/dhcpcd5.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounted /var/lib/dhcp.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounted /var/lib/pulse.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounted /tmp.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounted /var/spool.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounting /tmp/.config-root...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounting /tmp/.cache-pi...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounting /tmp/bluetooth...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounting /tmp/.config-pi...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounting /tmp/.cache-root...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounting /tmp/.local-pi...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounting /tmp/.backlight...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounting /tmp/.local-root...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting Flush Journal to Persistent Storage...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounted /tmp/.config-root.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounted /tmp/.cache-pi.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounted /tmp/bluetooth.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounted /tmp/.config-pi.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounted /tmp/.cache-root.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounted /tmp/.local-pi.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounted /tmp/.backlight.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounted /tmp/.local-root.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Flush Journal to Persistent Storage.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started udev Kernel Device Manager.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting Show Plymouth Boot Screen...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Received SIGRTMIN+20 from PID 180 (plymouthd).
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Show Plymouth Boot Screen.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Forward Password Requests to Plymouth Directory Watch.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Condition check resulted in Dispatch Password Requests to Console Directory Watch being skipped.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Reached target Local Encrypted Volumes.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Reached target Paths.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd-udevd[179]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd-udevd[175]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd-udevd[174]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd-udevd[173]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd-udevd[172]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Found device /dev/mmcblk0p1.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting File System Check on /dev/mmcblk0p1...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Condition check resulted in FUSE Control File System being skipped.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Condition check resulted in Dispatch Password Requests to Console Directory Watch being skipped.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Condition check resulted in Set Up Additional Binary Formats being skipped.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Condition check resulted in Rebuild Hardware Database being skipped.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Condition check resulted in Huge Pages File System being skipped.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd-udevd[177]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd-udevd[179]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd-udevd[176]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd-udevd[174]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd-udevd[171]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd-udevd[179]: Using default interface naming scheme 'v240'.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd-udevd[172]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd-fsck[258]: fsck.fat 4.1 (2017-01-24)
+Sep 11 21:50:21 CRANKSHAFT-NG systemd-fsck[258]: 0x41: Dirty bit is set. Fs was not properly unmounted and some data may be corrupt.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd-fsck[258]:  Automatically removing dirty bit.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd-fsck[258]: Performing changes.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd-fsck[258]: /dev/mmcblk0p1: 314 files, 122551/516190 clusters
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started File System Check on /dev/mmcblk0p1.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounting /boot...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Mounted /boot.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Reached target Local File Systems.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting Tell Plymouth To Write Out Runtime Data...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting Create Volatile Files and Directories...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Condition check resulted in Commit a transient machine-id on disk being skipped.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd-udevd[174]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting Raise network interfaces...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting Set console font and keymap...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting Preprocess NFS configuration...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Received SIGRTMIN+20 from PID 180 (plymouthd).
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: plymouth-read-write.service: Succeeded.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Tell Plymouth To Write Out Runtime Data.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd-udevd[175]: Process '/usr/sbin/alsactl -E HOME=/run/alsa restore 0' failed with exit code 2.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: nfs-config.service: Succeeded.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Preprocess NFS configuration.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Create Volatile Files and Directories.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Set console font and keymap.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting Update UTMP about System Boot/Shutdown...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Condition check resulted in RPC security service for NFS server being skipped.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Condition check resulted in RPC security service for NFS client and server being skipped.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Reached target NFS client services.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Reached target Remote File Systems (Pre).
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Reached target Remote File Systems.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Update UTMP about System Boot/Shutdown.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Reached target System Initialization.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Listening on GPS (Global Positioning System) Daemon Sockets.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Listening on D-Bus System Message Bus Socket.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Listening on triggerhappy.socket.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Listening on Avahi mDNS/DNS-SD Stack Activation Socket.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Reached target Sockets.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Reached target Basic System.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Regular background program processing daemon.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting GPS (Global Positioning System) Daemon...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting Crankshaft Bluetooth Pairing Restore Service...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started D-Bus System Message Bus.
+Sep 11 21:50:21 CRANKSHAFT-NG cron[336]: /var/spool/cron: No such file or directory
+Sep 11 21:50:21 CRANKSHAFT-NG cron[336]: /var/spool/cron: created
+Sep 11 21:50:21 CRANKSHAFT-NG cron[336]: crontabs: No such file or directory
+Sep 11 21:50:21 CRANKSHAFT-NG cron[336]: crontabs: created
+Sep 11 21:50:21 CRANKSHAFT-NG cron[336]: crontabs: chowned
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Condition check resulted in Copy user wpa_supplicant.conf being skipped.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Condition check resulted in getty on tty2-tty6 if dbus and logind are not available being skipped.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Manage Sound Card State (restore and store).
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting Save/Restore Sound Card State...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting Avahi mDNS/DNS-SD Stack...
+Sep 11 21:50:21 CRANKSHAFT-NG alsactl[347]: /usr/sbin/alsactl: load_state:1683: Cannot open /var/lib/alsa/asound.state for reading: No such file or directory
+Sep 11 21:50:21 CRANKSHAFT-NG alsactl[345]: alsactl 1.1.8 daemon started
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting System Logging Service...
+Sep 11 21:50:21 CRANKSHAFT-NG alsactl[345]: /usr/sbin/alsactl: load_state:1683Cannot open /var/lib/alsa/asound.state for reading: No such file or directory
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting DUN service...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting rng-tools.service...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting Login Service...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting LSB: Load kernel modules needed to enable cpufreq scaling...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Condition check resulted in Turn on SSH if /boot/ssh is present being skipped.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting USB Backup Restore Service...
+Sep 11 21:50:21 CRANKSHAFT-NG dundee[351]: oFono version 1.21
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Daily rotation of log files.
+Sep 11 21:50:21 CRANKSHAFT-NG rng-tools[352]: Starting Hardware RNG entropy gatherer daemon: rngd.
+Sep 11 21:50:21 CRANKSHAFT-NG rngd[365]: rngd 2-unofficial-mt.14 starting up...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting triggerhappy global hotkey daemon...
+Sep 11 21:50:21 CRANKSHAFT-NG avahi-daemon[348]: Found user 'avahi' (UID 108) and group 'avahi' (GID 113).
+Sep 11 21:50:21 CRANKSHAFT-NG avahi-daemon[348]: Successfully dropped root privileges.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd-udevd[171]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Sep 11 21:50:21 CRANKSHAFT-NG avahi-daemon[348]: avahi-daemon 0.7 starting up.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting Check for Raspberry Pi EEPROM updates...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Daily man-db regeneration.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started GPS (Global Positioning System) Daemon.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started rng-tools.service.
+Sep 11 21:50:21 CRANKSHAFT-NG thd[363]: Found socket passed from systemd
+Sep 11 21:50:21 CRANKSHAFT-NG rngd[365]: entropy feed to the kernel ready
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started System Logging Service.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Crankshaft Bluetooth Pairing Restore Service.
+Sep 11 21:50:21 CRANKSHAFT-NG rpi-eeprom-update[372]: This tool only works with a Raspberry Pi 4
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Save/Restore Sound Card State.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Check for Raspberry Pi EEPROM updates.
+Sep 11 21:50:21 CRANKSHAFT-NG avahi-daemon[348]: Successfully called chroot().
+Sep 11 21:50:21 CRANKSHAFT-NG avahi-daemon[348]: Successfully dropped remaining capabilities.
+Sep 11 21:50:21 CRANKSHAFT-NG avahi-daemon[348]: No service file found in /etc/avahi/services.
+Sep 11 21:50:21 CRANKSHAFT-NG thd[363]: Device /dev/input/event10 not suitable.
+Sep 11 21:50:21 CRANKSHAFT-NG avahi-daemon[348]: socket() failed: Address family not supported by protocol
+Sep 11 21:50:21 CRANKSHAFT-NG avahi-daemon[348]: Failed to create IPv6 socket, proceeding in IPv4 only mode
+Sep 11 21:50:21 CRANKSHAFT-NG avahi-daemon[348]: socket() failed: Address family not supported by protocol
+Sep 11 21:50:21 CRANKSHAFT-NG avahi-daemon[348]: Network interface enumeration completed.
+Sep 11 21:50:21 CRANKSHAFT-NG avahi-daemon[348]: Server startup complete. Host name is CRANKSHAFT-NG.local. Local service cookie is 834028904.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Login Service.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Reached target Sound Card.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting Crankshaft alsa state restore...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started DUN service.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Avahi mDNS/DNS-SD Stack.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started triggerhappy global hotkey daemon.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Raise network interfaces.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Received SIGRTMIN+21 from PID 180 (plymouthd).
+Sep 11 21:50:21 CRANKSHAFT-NG loadcpufreq[358]: Loading cpufreq kernel modules...done (none).
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started LSB: Load kernel modules needed to enable cpufreq scaling.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started USB Backup Restore Service.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Crankshaft Display Service.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Starting Crankshaft USB Detect Service...
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: alsastaterestore.service: Succeeded.
+Sep 11 21:50:21 CRANKSHAFT-NG systemd[1]: Started Crankshaft alsa state restore.
+Sep 11 21:50:22 CRANKSHAFT-NG systemd-udevd[174]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Sep 11 21:50:22 CRANKSHAFT-NG systemd-udevd[173]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Sep 11 21:50:22 CRANKSHAFT-NG systemd-udevd[179]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Sep 11 21:50:22 CRANKSHAFT-NG systemd-udevd[177]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Sep 11 21:50:22 CRANKSHAFT-NG systemd-udevd[178]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Sep 11 21:50:22 CRANKSHAFT-NG systemd-udevd[169]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Sep 11 21:50:22 CRANKSHAFT-NG systemd-udevd[176]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Sep 11 21:50:22 CRANKSHAFT-NG systemd-udevd[172]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Sep 11 21:50:22 CRANKSHAFT-NG systemd-udevd[175]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Sep 11 21:50:22 CRANKSHAFT-NG systemd-udevd[171]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Sep 11 21:50:23 CRANKSHAFT-NG systemd[1]: Started Crankshaft USB Detect Service.
+Sep 11 21:50:23 CRANKSHAFT-NG systemd[1]: Started Crankshaft Day Mode Timer.
+Sep 11 21:50:23 CRANKSHAFT-NG systemd[1]: Started Crankshaft Night Mode Timer.
+Sep 11 21:50:23 CRANKSHAFT-NG systemd[1]: Starting dhcpcd on all interfaces...
+Sep 11 21:50:23 CRANKSHAFT-NG systemd[1]: Started Crankshaft GPIO to keyboard mapper.
+Sep 11 21:50:23 CRANKSHAFT-NG systemd[1]: Started Crankshaft PulseAudio system server.
+Sep 11 21:50:23 CRANKSHAFT-NG systemd[1]: Starting Crankshaft Android Auto Headunit...
+Sep 11 21:50:23 CRANKSHAFT-NG systemd[1]: Started Crankshaft Debug Mode Service.
+Sep 11 21:50:23 CRANKSHAFT-NG systemd[1]: Starting Crankshaft Dev Mode Service...
+Sep 11 21:50:23 CRANKSHAFT-NG systemd[1]: plymouth-start.service: Succeeded.
+Sep 11 21:50:23 CRANKSHAFT-NG systemd[1]: Started Crankshaft Android Auto Headunit.
+Sep 11 21:50:23 CRANKSHAFT-NG systemd[1]: Received SIGRTMIN+21 from PID 180 (n/a).
+Sep 11 21:50:23 CRANKSHAFT-NG systemd[1]: Started Crankshaft Android Auto Bluetooth Service.
+Sep 11 21:50:23 CRANKSHAFT-NG systemd[1]: Started Crankshaft Custom Brightness Exec Service.
+Sep 11 21:50:23 CRANKSHAFT-NG systemd[1]: Started Crankshaft Wifi Hotspot Service.
+Sep 11 21:50:23 CRANKSHAFT-NG systemd[1]: Started Crankshaft GPIO Trigger Service.
+Sep 11 21:50:23 CRANKSHAFT-NG systemd[1]: openauto.service: Main process exited, code=exited, status=1/FAILURE
+Sep 11 21:50:23 CRANKSHAFT-NG systemd[1]: openauto.service: Failed with result 'exit-code'.
+Sep 11 21:50:23 CRANKSHAFT-NG systemd-udevd[179]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Sep 11 21:50:23 CRANKSHAFT-NG dbus-daemon[340]: [system] Activating via systemd: service name='org.bluez' unit='dbus-org.bluez.service' requested by ':1.5' (uid=112 pid=697 comm="/usr/bin/pulseaudio --daemonize=no --system --disa")
+Sep 11 21:50:23 CRANKSHAFT-NG dbus-daemon[340]: [system] Activation via systemd failed for unit 'dbus-org.bluez.service': Unit dbus-org.bluez.service not found.
+Sep 11 21:50:23 CRANKSHAFT-NG dhcpcd[797]: dev: loaded udev
+Sep 11 21:50:24 CRANKSHAFT-NG dhcpcd[797]: wlan0: starting wpa_supplicant
+Sep 11 21:50:24 CRANKSHAFT-NG dhcpcd-run-hooks[863]: wlan0: starting wpa_supplicant
+Sep 11 21:50:24 CRANKSHAFT-NG systemd[1]: Started Crankshaft Dev Mode Service.
+Sep 11 21:50:24 CRANKSHAFT-NG systemd[1]: Started Crankshaft I2C Check Service.
+Sep 11 21:50:24 CRANKSHAFT-NG systemd[1]: Started Crankshaft Timers Startup Service.
+Sep 11 21:50:24 CRANKSHAFT-NG systemd[1]: Starting Crankshaft Tap2Wake Service...
+Sep 11 21:50:24 CRANKSHAFT-NG dhcpcd[797]: Terminated
+Sep 11 21:50:24 CRANKSHAFT-NG dhcpcd[797]: wlan0: failed to start wpa_supplicant
+Sep 11 21:50:24 CRANKSHAFT-NG dhcpcd-run-hooks[870]: wlan0: failed to start wpa_supplicant
+Sep 11 21:50:24 CRANKSHAFT-NG dhcpcd[797]: wlan0: connected to Access Point `'
+Sep 11 21:50:24 CRANKSHAFT-NG dhcpcd[797]: wlan0: waiting for carrier
+Sep 11 21:50:24 CRANKSHAFT-NG avahi-daemon[348]: Joining mDNS multicast group on interface wlan0.IPv4 with address 192.168.254.1.
+Sep 11 21:50:24 CRANKSHAFT-NG systemd[1]: Started Crankshaft Tap2Wake Service.
+Sep 11 21:50:24 CRANKSHAFT-NG avahi-daemon[348]: New relevant interface wlan0.IPv4 for mDNS.
+Sep 11 21:50:24 CRANKSHAFT-NG avahi-daemon[348]: Registering new address record for 192.168.254.1 on wlan0.IPv4.
+Sep 11 21:50:24 CRANKSHAFT-NG avahi-daemon[348]: Withdrawing address record for 192.168.254.1 on wlan0.
+Sep 11 21:50:24 CRANKSHAFT-NG avahi-daemon[348]: Leaving mDNS multicast group on interface wlan0.IPv4 with address 192.168.254.1.
+Sep 11 21:50:24 CRANKSHAFT-NG avahi-daemon[348]: Interface wlan0.IPv4 no longer relevant for mDNS.
+Sep 11 21:50:24 CRANKSHAFT-NG avahi-daemon[348]: Joining mDNS multicast group on interface wlan0.IPv4 with address 192.168.254.1.
+Sep 11 21:50:24 CRANKSHAFT-NG avahi-daemon[348]: New relevant interface wlan0.IPv4 for mDNS.
+Sep 11 21:50:24 CRANKSHAFT-NG avahi-daemon[348]: Registering new address record for 192.168.254.1 on wlan0.IPv4.
+Sep 11 21:50:24 CRANKSHAFT-NG systemd[1]: Starting Crankshaft Startup Service...
+Sep 11 21:50:24 CRANKSHAFT-NG systemd[1]: Started Crankshaft Startup Service.
+Sep 11 21:50:24 CRANKSHAFT-NG systemd[1]: Starting Crankshaft User startup Service...
+Sep 11 21:50:24 CRANKSHAFT-NG dbus-daemon[340]: [system] Activating via systemd: service name='org.bluez' unit='dbus-org.bluez.service' requested by ':1.6' (uid=0 pid=734 comm="/usr/local/bin/btservice ")
+Sep 11 21:50:24 CRANKSHAFT-NG dbus-daemon[340]: [system] Activation via systemd failed for unit 'dbus-org.bluez.service': Unit dbus-org.bluez.service not found.
+Sep 11 21:50:24 CRANKSHAFT-NG dbus-daemon[340]: [system] Activating via systemd: service name='org.bluez' unit='dbus-org.bluez.service' requested by ':1.6' (uid=0 pid=734 comm="/usr/local/bin/btservice ")
+Sep 11 21:50:24 CRANKSHAFT-NG dbus-daemon[340]: [system] Activation via systemd failed for unit 'dbus-org.bluez.service': Unit dbus-org.bluez.service not found.
+Sep 11 21:50:24 CRANKSHAFT-NG btservice[734]: Cannot find a running Bluez. Please check the Bluez installation.
+Sep 11 21:50:24 CRANKSHAFT-NG dbus-daemon[340]: [system] Activating via systemd: service name='org.bluez' unit='dbus-org.bluez.service' requested by ':1.6' (uid=0 pid=734 comm="/usr/local/bin/btservice ")
+Sep 11 21:50:24 CRANKSHAFT-NG dbus-daemon[340]: [system] Activation via systemd failed for unit 'dbus-org.bluez.service': Unit dbus-org.bluez.service not found.
+Sep 11 21:50:25 CRANKSHAFT-NG systemd[1]: Started Crankshaft User startup Service.
+Sep 11 21:50:25 CRANKSHAFT-NG dbus-daemon[340]: [system] Activating via systemd: service name='org.bluez' unit='dbus-org.bluez.service' requested by ':1.6' (uid=0 pid=734 comm="/usr/local/bin/btservice ")
+Sep 11 21:50:25 CRANKSHAFT-NG dbus-daemon[340]: [system] Activation via systemd failed for unit 'dbus-org.bluez.service': Unit dbus-org.bluez.service not found.
+Sep 11 21:50:25 CRANKSHAFT-NG btservice[734]: qt.bluetooth.bluez: Device does not support Bluetooth or "00:00:00:00:00:00" is not a valid local adapter
+Sep 11 21:50:25 CRANKSHAFT-NG btservice[734]: [2022-09-11 21:50:25.009614] [0x727e8040] [warning] [OpenAuto] [Configuration] failed to read configuration file: openauto.ini, error: openauto.ini: cannot open file. Using default configuration.
+Sep 11 21:50:25 CRANKSHAFT-NG btservice[734]: [2022-09-11 21:50:25.185318] [0x727e8040] [error]   [OpenAuto] [btservice] Server start failed.
+Sep 11 21:50:25 CRANKSHAFT-NG systemd[1]: btservice.service: Main process exited, code=exited, status=2/INVALIDARGUMENT
+Sep 11 21:50:25 CRANKSHAFT-NG systemd[1]: btservice.service: Failed with result 'exit-code'.
+Sep 11 21:50:25 CRANKSHAFT-NG systemd[1]: openauto.service: Service RestartSec=2s expired, scheduling restart.
+Sep 11 21:50:25 CRANKSHAFT-NG systemd[1]: openauto.service: Scheduled restart job, restart counter is at 1.
+Sep 11 21:50:25 CRANKSHAFT-NG systemd[1]: Stopped Crankshaft Android Auto Headunit.
+Sep 11 21:50:25 CRANKSHAFT-NG systemd[1]: Starting Crankshaft Android Auto Headunit...
+Sep 11 21:50:25 CRANKSHAFT-NG systemd[1]: Started Crankshaft Android Auto Headunit.
+Sep 11 21:50:27 CRANKSHAFT-NG service_openauto.sh[1482]: chmod: cannot access '/tmp/autoapp_helper_command': No such file or directory
+Sep 11 21:50:27 CRANKSHAFT-NG systemd[1]: btservice.service: Service RestartSec=2s expired, scheduling restart.
+Sep 11 21:50:27 CRANKSHAFT-NG systemd[1]: btservice.service: Scheduled restart job, restart counter is at 1.
+Sep 11 21:50:27 CRANKSHAFT-NG systemd[1]: Stopped Crankshaft Android Auto Bluetooth Service.
+Sep 11 21:50:27 CRANKSHAFT-NG systemd[1]: Started Crankshaft Android Auto Bluetooth Service.
+Sep 11 21:50:27 CRANKSHAFT-NG service_openauto.sh[1482]: Usage: grep [OPTION]... PATTERNS [FILE]...
+Sep 11 21:50:27 CRANKSHAFT-NG service_openauto.sh[1482]: Try 'grep --help' for more information.
+Sep 11 21:50:27 CRANKSHAFT-NG dbus-daemon[340]: [system] Activating via systemd: service name='org.bluez' unit='dbus-org.bluez.service' requested by ':1.7' (uid=0 pid=2550 comm="/usr/local/bin/btservice ")
+Sep 11 21:50:27 CRANKSHAFT-NG dbus-daemon[340]: [system] Activation via systemd failed for unit 'dbus-org.bluez.service': Unit dbus-org.bluez.service not found.
+Sep 11 21:50:27 CRANKSHAFT-NG dbus-daemon[340]: [system] Activating via systemd: service name='org.bluez' unit='dbus-org.bluez.service' requested by ':1.7' (uid=0 pid=2550 comm="/usr/local/bin/btservice ")
+Sep 11 21:50:27 CRANKSHAFT-NG dbus-daemon[340]: [system] Activation via systemd failed for unit 'dbus-org.bluez.service': Unit dbus-org.bluez.service not found.
+Sep 11 21:50:27 CRANKSHAFT-NG btservice[2550]: Cannot find a running Bluez. Please check the Bluez installation.
+Sep 11 21:50:27 CRANKSHAFT-NG dbus-daemon[340]: [system] Activating via systemd: service name='org.bluez' unit='dbus-org.bluez.service' requested by ':1.7' (uid=0 pid=2550 comm="/usr/local/bin/btservice ")
+Sep 11 21:50:27 CRANKSHAFT-NG dbus-daemon[340]: [system] Activation via systemd failed for unit 'dbus-org.bluez.service': Unit dbus-org.bluez.service not found.
+Sep 11 21:50:27 CRANKSHAFT-NG dbus-daemon[340]: [system] Activating via systemd: service name='org.bluez' unit='dbus-org.bluez.service' requested by ':1.7' (uid=0 pid=2550 comm="/usr/local/bin/btservice ")
+Sep 11 21:50:27 CRANKSHAFT-NG dbus-daemon[340]: [system] Activation via systemd failed for unit 'dbus-org.bluez.service': Unit dbus-org.bluez.service not found.
+Sep 11 21:50:27 CRANKSHAFT-NG btservice[2550]: qt.bluetooth.bluez: Device does not support Bluetooth or "00:00:00:00:00:00" is not a valid local adapter
+Sep 11 21:50:27 CRANKSHAFT-NG btservice[2550]: [2022-09-11 21:50:27.874798] [0x72832040] [error]   [OpenAuto] [btservice] Server start failed.
+Sep 11 21:50:27 CRANKSHAFT-NG systemd[1]: btservice.service: Main process exited, code=exited, status=2/INVALIDARGUMENT
+Sep 11 21:50:27 CRANKSHAFT-NG systemd[1]: btservice.service: Failed with result 'exit-code'.
+Sep 11 21:50:29 CRANKSHAFT-NG service_openauto.sh[1482]: X.Org X Server 1.20.4
+Sep 11 21:50:29 CRANKSHAFT-NG service_openauto.sh[1482]: X Protocol Version 11, Revision 0
+Sep 11 21:50:29 CRANKSHAFT-NG service_openauto.sh[1482]: Build Operating System: Linux 5.4.0-109-generic armv8l Raspbian
+Sep 11 21:50:29 CRANKSHAFT-NG service_openauto.sh[1482]: Current Operating System: Linux CRANKSHAFT-NG 5.10.103-v7+ #1529 SMP Tue Mar 8 12:21:37 GMT 2022 armv7l
+Sep 11 21:50:29 CRANKSHAFT-NG service_openauto.sh[1482]: Kernel command line: coherent_pool=1M 8250.nr_uarts=0 snd_bcm2835.enable_compat_alsa=0 snd_bcm2835.enable_hdmi=1 bcm2708_fb.fbwidth=1824 bcm2708_fb.fbheight=984 bcm2708_fb.fbswap=1 smsc95xx.macaddr=B8:27:EB:EF:48:3C vc_mem.mem_base=0x1ec00000 vc_mem.mem_size=0x20000000  console=tty3 root=/dev/mmcblk0p2 ro rootfstype=ext4 elevator=deadline fsck.repair=yes rootwait quiet logo.nologo loglevel=0 vt.global_cursor_default=0 noswap splash plymouth.ignore-serial-consoles consoleblank=0 ipv6.disable=1
+Sep 11 21:50:29 CRANKSHAFT-NG service_openauto.sh[1482]: Build Date: 04 August 2022  12:56:42PM
+Sep 11 21:50:29 CRANKSHAFT-NG service_openauto.sh[1482]: xorg-server 2:1.20.4-1+rpt4+deb10u5 (https://www.debian.org/support)
+Sep 11 21:50:29 CRANKSHAFT-NG service_openauto.sh[1482]: Current version of pixman: 0.36.0
+Sep 11 21:50:29 CRANKSHAFT-NG service_openauto.sh[1482]: #011Before reporting problems, check http://wiki.x.org
+Sep 11 21:50:29 CRANKSHAFT-NG service_openauto.sh[1482]: #011to make sure that you have the latest version.
+Sep 11 21:50:29 CRANKSHAFT-NG service_openauto.sh[1482]: Markers: (--) probed, (**) from config file, (==) default setting,
+Sep 11 21:50:29 CRANKSHAFT-NG service_openauto.sh[1482]: #011(++) from command line, (!!) notice, (II) informational,
+Sep 11 21:50:29 CRANKSHAFT-NG service_openauto.sh[1482]: #011(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+Sep 11 21:50:29 CRANKSHAFT-NG service_openauto.sh[1482]: (==) Log file: "/var/log/Xorg.0.log", Time: Sun Sep 11 21:50:29 2022
+Sep 11 21:50:29 CRANKSHAFT-NG service_openauto.sh[1482]: (==) Using config directory: "/etc/X11/xorg.conf.d"
+Sep 11 21:50:29 CRANKSHAFT-NG service_openauto.sh[1482]: (==) Using system config directory "/usr/share/X11/xorg.conf.d"
+Sep 11 21:50:30 CRANKSHAFT-NG systemd[1]: btservice.service: Service RestartSec=2s expired, scheduling restart.
+Sep 11 21:50:30 CRANKSHAFT-NG systemd[1]: btservice.service: Scheduled restart job, restart counter is at 2.
+Sep 11 21:50:30 CRANKSHAFT-NG systemd[1]: Stopped Crankshaft Android Auto Bluetooth Service.
+Sep 11 21:50:30 CRANKSHAFT-NG systemd[1]: Started Crankshaft Android Auto Bluetooth Service.
+Sep 11 21:50:30 CRANKSHAFT-NG dbus-daemon[340]: [system] Activating via systemd: service name='org.bluez' unit='dbus-org.bluez.service' requested by ':1.11' (uid=0 pid=4016 comm="/usr/local/bin/btservice ")
+Sep 11 21:50:30 CRANKSHAFT-NG dbus-daemon[340]: [system] Activation via systemd failed for unit 'dbus-org.bluez.service': Unit dbus-org.bluez.service not found.
+Sep 11 21:50:30 CRANKSHAFT-NG dbus-daemon[340]: [system] Activating via systemd: service name='org.bluez' unit='dbus-org.bluez.service' requested by ':1.11' (uid=0 pid=4016 comm="/usr/local/bin/btservice ")
+Sep 11 21:50:30 CRANKSHAFT-NG dbus-daemon[340]: [system] Activation via systemd failed for unit 'dbus-org.bluez.service': Unit dbus-org.bluez.service not found.
+Sep 11 21:50:30 CRANKSHAFT-NG btservice[4016]: Cannot find a running Bluez. Please check the Bluez installation.
+Sep 11 21:50:30 CRANKSHAFT-NG dbus-daemon[340]: [system] Activating via systemd: service name='org.bluez' unit='dbus-org.bluez.service' requested by ':1.11' (uid=0 pid=4016 comm="/usr/local/bin/btservice ")
+Sep 11 21:50:30 CRANKSHAFT-NG dbus-daemon[340]: [system] Activation via systemd failed for unit 'dbus-org.bluez.service': Unit dbus-org.bluez.service not found.
+Sep 11 21:50:30 CRANKSHAFT-NG dbus-daemon[340]: [system] Activating via systemd: service name='org.bluez' unit='dbus-org.bluez.service' requested by ':1.11' (uid=0 pid=4016 comm="/usr/local/bin/btservice ")
+Sep 11 21:50:30 CRANKSHAFT-NG dbus-daemon[340]: [system] Activation via systemd failed for unit 'dbus-org.bluez.service': Unit dbus-org.bluez.service not found.
+Sep 11 21:50:30 CRANKSHAFT-NG btservice[4016]: qt.bluetooth.bluez: Device does not support Bluetooth or "00:00:00:00:00:00" is not a valid local adapter
+Sep 11 21:50:30 CRANKSHAFT-NG btservice[4016]: [2022-09-11 21:50:30.497794] [0x728ad040] [error]   [OpenAuto] [btservice] Server start failed.
+Sep 11 21:50:30 CRANKSHAFT-NG systemd[1]: btservice.service: Main process exited, code=exited, status=2/INVALIDARGUMENT
+Sep 11 21:50:30 CRANKSHAFT-NG systemd[1]: btservice.service: Failed with result 'exit-code'.
+Sep 11 21:50:32 CRANKSHAFT-NG systemd[1]: btservice.service: Service RestartSec=2s expired, scheduling restart.
+Sep 11 21:50:32 CRANKSHAFT-NG systemd[1]: btservice.service: Scheduled restart job, restart counter is at 3.
+Sep 11 21:50:32 CRANKSHAFT-NG systemd[1]: Stopped Crankshaft Android Auto Bluetooth Service.
+Sep 11 21:50:32 CRANKSHAFT-NG systemd[1]: btservice.service: Start request repeated too quickly.
+Sep 11 21:50:32 CRANKSHAFT-NG systemd[1]: btservice.service: Failed with result 'exit-code'.
+Sep 11 21:50:32 CRANKSHAFT-NG systemd[1]: Failed to start Crankshaft Android Auto Bluetooth Service.
+Sep 11 21:50:33 CRANKSHAFT-NG service_openauto.sh[1482]: QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-pi'
+Sep 11 21:50:33 CRANKSHAFT-NG dbus-daemon[340]: [system] Activating via systemd: service name='org.bluez' unit='dbus-org.bluez.service' requested by ':1.12' (uid=1000 pid=5399 comm="autoapp --platform xcb ")
+Sep 11 21:50:33 CRANKSHAFT-NG dbus-daemon[340]: [system] Activation via systemd failed for unit 'dbus-org.bluez.service': Unit dbus-org.bluez.service not found.
+Sep 11 21:50:33 CRANKSHAFT-NG dbus-daemon[340]: [system] Activating via systemd: service name='org.bluez' unit='dbus-org.bluez.service' requested by ':1.12' (uid=1000 pid=5399 comm="autoapp --platform xcb ")
+Sep 11 21:50:33 CRANKSHAFT-NG dbus-daemon[340]: [system] Activation via systemd failed for unit 'dbus-org.bluez.service': Unit dbus-org.bluez.service not found.
+Sep 11 21:50:33 CRANKSHAFT-NG service_openauto.sh[1482]: Cannot find a running Bluez. Please check the Bluez installation.
+Sep 11 21:50:33 CRANKSHAFT-NG dbus-daemon[340]: [system] Activating via systemd: service name='org.bluez' unit='dbus-org.bluez.service' requested by ':1.12' (uid=1000 pid=5399 comm="autoapp --platform xcb ")
+Sep 11 21:50:33 CRANKSHAFT-NG dbus-daemon[340]: [system] Activation via systemd failed for unit 'dbus-org.bluez.service': Unit dbus-org.bluez.service not found.
+Sep 11 21:50:34 CRANKSHAFT-NG service_openauto.sh[1482]: libpng warning: iCCP: known incorrect sRGB profile
+Sep 11 21:50:39 CRANKSHAFT-NG service_openauto.sh[1482]: error: XDG_RUNTIME_DIR not set in the environment.
+Sep 11 21:50:41 CRANKSHAFT-NG service_openauto.sh[1482]: error: XDG_RUNTIME_DIR not set in the environment.
+Sep 11 21:50:41 CRANKSHAFT-NG dbus-daemon[340]: [system] Activating via systemd: service name='org.bluez' unit='dbus-org.bluez.service' requested by ':1.12' (uid=1000 pid=5399 comm="autoapp --platform xcb ")
+Sep 11 21:50:41 CRANKSHAFT-NG dbus-daemon[340]: [system] Activation via systemd failed for unit 'dbus-org.bluez.service': Unit dbus-org.bluez.service not found.
+Sep 11 21:50:41 CRANKSHAFT-NG service_openauto.sh[1482]: libEGL warning: DRI2: failed to authenticate
+Sep 11 21:50:50 CRANKSHAFT-NG systemd[1]: systemd-fsckd.service: Succeeded.
+Sep 11 21:50:54 CRANKSHAFT-NG dhcpcd[797]: timed out
+Sep 11 21:50:54 CRANKSHAFT-NG dhcpcd[797]: timed out
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Started dhcpcd on all interfaces.
+Sep 11 21:50:54 CRANKSHAFT-NG dhcpcd[797]: forked to background, child pid 5471
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Reached target Network.
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Starting Permit User Sessions...
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Condition check resulted in fast remote file copy program daemon being skipped.
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Starting OpenBSD Secure Shell server...
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Starting /etc/rc.local Compatibility...
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Starting Network Time Service...
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Starting dnsmasq - A lightweight DHCP and caching DNS server...
+Sep 11 21:50:54 CRANKSHAFT-NG dnsmasq[5477]: dnsmasq: syntax check OK.
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Started Permit User Sessions.
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Started /etc/rc.local Compatibility.
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Starting Hold until boot process finishes up...
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Starting Crankshaft Bluetooth Service...
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Started Crankshaft Update Check.
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Reached target Timers.
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Starting LSB: set CPUFreq kernel parameters...
+Sep 11 21:50:54 CRANKSHAFT-NG ntpd[5475]: ntpd 4.2.8p12@1.3728-o (1): Starting
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: plymouth-quit-wait.service: Succeeded.
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Started Hold until boot process finishes up.
+Sep 11 21:50:54 CRANKSHAFT-NG ntpd[5475]: Command line: /usr/sbin/ntpd -p /var/run/ntpd.pid -g -u 110:114
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Started Network Time Service.
+Sep 11 21:50:54 CRANKSHAFT-NG ntpd[5499]: proto: precision = 1.406 usec (-19)
+Sep 11 21:50:54 CRANKSHAFT-NG ntpd[5499]: restrict: ignoring line 40, mask '::' unusable.
+Sep 11 21:50:54 CRANKSHAFT-NG ntpd[5499]: leapsecond file ('/usr/share/zoneinfo/leap-seconds.list'): good hash signature
+Sep 11 21:50:54 CRANKSHAFT-NG ntpd[5499]: leapsecond file ('/usr/share/zoneinfo/leap-seconds.list'): loaded, expire=2022-12-28T00:00:00Z last=2017-01-01T00:00:00Z ofs=37
+Sep 11 21:50:54 CRANKSHAFT-NG ntpd[5499]: Listen and drop on 0 v4wildcard 0.0.0.0:123
+Sep 11 21:50:54 CRANKSHAFT-NG ntpd[5499]: Listen normally on 1 lo 127.0.0.1:123
+Sep 11 21:50:54 CRANKSHAFT-NG ntpd[5499]: Listening on routing socket on fd #18 for interface updates
+Sep 11 21:50:54 CRANKSHAFT-NG ntpd[5499]: kernel reports TIME_ERROR: 0x41: Clock Unsynchronized
+Sep 11 21:50:54 CRANKSHAFT-NG ntpd[5499]: kernel reports TIME_ERROR: 0x41: Clock Unsynchronized
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Started Crankshaft Bluetooth Service.
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Started Crankshaft Bluetooth Auto Pairing Service.
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Started Crankshaft Bluetooth Device Detect Service.
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Started Getty on tty3.
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Reached target Login Prompts.
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Condition check resulted in Crankshaft Lightsensor Service being skipped.
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Started OpenBSD Secure Shell server.
+Sep 11 21:50:54 CRANKSHAFT-NG cpufrequtils[5494]: CPUFreq Utilities: Setting performance CPUFreq governor...CPU0...CPU1...CPU2...CPU3...done.
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Started LSB: set CPUFreq kernel parameters.
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Reached target Multi-User System.
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Reached target Graphical Interface.
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Starting Update UTMP about System Runlevel Changes...
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: systemd-update-utmp-runlevel.service: Succeeded.
+Sep 11 21:50:54 CRANKSHAFT-NG systemd[1]: Started Update UTMP about System Runlevel Changes.
+Sep 11 21:50:55 CRANKSHAFT-NG systemd[1]: Started dnsmasq - A lightweight DHCP and caching DNS server.
+Sep 11 21:50:55 CRANKSHAFT-NG systemd[1]: Reached target Host and Network Name Lookups.
+Sep 11 21:50:55 CRANKSHAFT-NG systemd[1]: Startup finished in 3.012s (kernel) + 38.337s (userspace) = 41.349s.
+Sep 11 21:50:55 CRANKSHAFT-NG systemd[1]: Starting Advanced IEEE 802.11 AP and IEEE 802.1X/WPA/WPA2/EAP Authenticator...
+Sep 11 21:50:55 CRANKSHAFT-NG hostapd[5587]: Configuration file: /etc/hostapd/hostapd.conf
+Sep 11 21:50:55 CRANKSHAFT-NG hostapd[5587]: wlan0: interface state UNINITIALIZED->COUNTRY_UPDATE
+Sep 11 21:50:55 CRANKSHAFT-NG systemd[1]: Started Advanced IEEE 802.11 AP and IEEE 802.1X/WPA/WPA2/EAP Authenticator.
+Sep 11 21:50:55 CRANKSHAFT-NG dhcpcd[5471]: wlan0: carrier acquired
+Sep 11 21:50:55 CRANKSHAFT-NG dhcpcd[5471]: DUID 00:01:00:01:2a:b1:14:bf:e4:5f:01:f5:9a:82
+Sep 11 21:50:55 CRANKSHAFT-NG dhcpcd[5471]: wlan0: IAID 01:f5:9a:82
+Sep 11 21:50:55 CRANKSHAFT-NG dhcpcd[5471]: wlan0: adding address fe80::1cfa:5980:64e2:58a2
+Sep 11 21:50:55 CRANKSHAFT-NG dhcpcd[5471]: ipv6_addaddr1: Operation not supported
+Sep 11 21:50:55 CRANKSHAFT-NG systemd[1]: Started Crankshaft Wifi Hotspot Monitor Service.
+Sep 11 21:50:55 CRANKSHAFT-NG ntpd[5499]: error resolving pool 0.debian.pool.ntp.org: Temporary failure in name resolution (-3)
+Sep 11 21:50:55 CRANKSHAFT-NG dhcpcd[5471]: wlan0: soliciting an IPv6 router
+Sep 11 21:50:55 CRANKSHAFT-NG dhcpcd[5471]: ipv6nd_startrs1: Address family not supported by protocol
+Sep 11 21:50:55 CRANKSHAFT-NG systemd[1]: hotspot.service: Succeeded.
+Sep 11 21:50:56 CRANKSHAFT-NG dhcpcd[5471]: wlan0: soliciting a DHCP lease
+Sep 11 21:50:56 CRANKSHAFT-NG ntpd[5499]: Listen normally on 2 wlan0 192.168.254.1:123
+Sep 11 21:50:56 CRANKSHAFT-NG ntpd[5499]: new interface(s) found: waking up resolver
+Sep 11 21:50:56 CRANKSHAFT-NG ntpd[5499]: error resolving pool 1.debian.pool.ntp.org: Temporary failure in name resolution (-3)
+Sep 11 21:50:57 CRANKSHAFT-NG ntpd[5499]: error resolving pool 2.debian.pool.ntp.org: Temporary failure in name resolution (-3)
+Sep 11 21:50:58 CRANKSHAFT-NG ntpd[5499]: error resolving pool 3.debian.pool.ntp.org: Temporary failure in name resolution (-3)
+Sep 11 21:51:00 CRANKSHAFT-NG systemd[1]: Started Crankshaft Night Mode Service.
+Sep 11 21:51:00 CRANKSHAFT-NG systemd[1]: Stopping Crankshaft Tap2Wake Service...
+Sep 11 21:51:00 CRANKSHAFT-NG systemd[1]: nightmode.service: Succeeded.
+Sep 11 21:51:00 CRANKSHAFT-NG systemd[1]: tap2wake.service: Succeeded.
+Sep 11 21:51:00 CRANKSHAFT-NG systemd[1]: Stopped Crankshaft Tap2Wake Service.
+Sep 11 21:51:00 CRANKSHAFT-NG systemd[1]: Starting Crankshaft Tap2Wake Service...
+Sep 11 21:51:00 CRANKSHAFT-NG systemd[1]: Started Crankshaft Tap2Wake Service.
+Sep 11 21:51:01 CRANKSHAFT-NG dhcpcd[5471]: wlan0: probing for an IPv4LL address
+Sep 11 21:51:06 CRANKSHAFT-NG dhcpcd[5471]: wlan0: using IPv4LL address 169.254.11.26
+Sep 11 21:51:06 CRANKSHAFT-NG avahi-daemon[348]: Registering new address record for 169.254.11.26 on wlan0.IPv4.
+Sep 11 21:51:06 CRANKSHAFT-NG dhcpcd[5471]: wlan0: adding route to 169.254.0.0/16
+Sep 11 21:51:06 CRANKSHAFT-NG dhcpcd[5471]: wlan0: adding default route
+Sep 11 21:51:07 CRANKSHAFT-NG ntpd[5499]: Listen normally on 3 wlan0 169.254.11.26:123
+Sep 11 21:51:07 CRANKSHAFT-NG ntpd[5499]: new interface(s) found: waking up resolver
+Sep 11 21:51:14 CRANKSHAFT-NG hostapd: wlan0: STA aa:9c:b7:2f:c8:42 IEEE 802.11: associated
+Sep 11 21:51:30 CRANKSHAFT-NG systemd[1]: Stopping Crankshaft Tap2Wake Service...
+Sep 11 21:51:30 CRANKSHAFT-NG systemd[1]: tap2wake.service: Succeeded.
+Sep 11 21:51:30 CRANKSHAFT-NG systemd[1]: Stopped Crankshaft Tap2Wake Service.
+Sep 11 21:51:30 CRANKSHAFT-NG systemd[1]: Starting Crankshaft Tap2Wake Service...
+Sep 11 21:51:30 CRANKSHAFT-NG systemd[1]: Started Crankshaft Tap2Wake Service.
+Sep 11 21:51:47 CRANKSHAFT-NG systemd[1]: Stopping Crankshaft Tap2Wake Service...
+Sep 11 21:51:47 CRANKSHAFT-NG systemd[1]: tap2wake.service: Succeeded.
+Sep 11 21:51:47 CRANKSHAFT-NG systemd[1]: Stopped Crankshaft Tap2Wake Service.
+Sep 11 21:51:47 CRANKSHAFT-NG systemd[1]: Starting Crankshaft Tap2Wake Service...
+Sep 11 21:51:47 CRANKSHAFT-NG systemd[1]: Started Crankshaft Tap2Wake Service.

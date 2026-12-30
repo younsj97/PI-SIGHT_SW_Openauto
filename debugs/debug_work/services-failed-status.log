@@ -1,0 +1,14 @@
+● btservice.service - Crankshaft Android Auto Bluetooth Service
+   Loaded: loaded (/etc/systemd/system/btservice.service; enabled; vendor preset: enabled)
+   Active: failed (Result: exit-code) since Sun 2022-09-11 21:50:32 GMT; 1min 39s ago
+ Main PID: 4016 (code=exited, status=2)
+
+Sep 11 21:50:32 CRANKSHAFT-NG systemd[1]: btservice.service: Service RestartSec=2s expired, scheduling restart.
+Sep 11 21:50:32 CRANKSHAFT-NG systemd[1]: btservice.service: Scheduled restart job, restart counter is at 3.
+Sep 11 21:50:32 CRANKSHAFT-NG systemd[1]: Stopped Crankshaft Android Auto Bluetooth Service.
+Sep 11 21:50:32 CRANKSHAFT-NG systemd[1]: btservice.service: Start request repeated too quickly.
+Sep 11 21:50:32 CRANKSHAFT-NG systemd[1]: btservice.service: Failed with result 'exit-code'.
+Sep 11 21:50:32 CRANKSHAFT-NG systemd[1]: Failed to start Crankshaft Android Auto Bluetooth Service.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------

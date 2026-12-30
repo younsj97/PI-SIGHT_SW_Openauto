@@ -1,0 +1,1091 @@
+● alsa-restore.service - Save/Restore Sound Card State
+   Loaded: loaded (/lib/systemd/system/alsa-restore.service; static; vendor preset: enabled)
+   Active: active (exited) since Tue 2026-12-29 15:53:45 UTC; 2min 16s ago
+     Docs: man:alsactl(1)
+ Main PID: 438 (code=exited, status=99)
+    Tasks: 0 (limit: 718)
+   CGroup: /system.slice/alsa-restore.service
+
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Starting Save/Restore Sound Card State...
+Dec 29 15:53:45 CRANKSHAFT-NG alsactl[438]: /usr/sbin/alsactl: load_state:1683: Cannot open /var/lib/alsa/asound.state for reading: No such file or directory
+Dec 29 15:53:45 CRANKSHAFT-NG alsactl[438]: Found hardware: "snd_rpi_i2s_car" "" "" "" ""
+Dec 29 15:53:45 CRANKSHAFT-NG alsactl[438]: Hardware is initialized using a generic method
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Started Save/Restore Sound Card State.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● alsa-state.service - Manage Sound Card State (restore and store)
+   Loaded: loaded (/lib/systemd/system/alsa-state.service; static; vendor preset: enabled)
+   Active: active (running) since Tue 2026-12-29 15:53:45 UTC; 2min 16s ago
+     Docs: man:alsactl(1)
+ Main PID: 432 (alsactl)
+    Tasks: 1 (limit: 718)
+   CGroup: /system.slice/alsa-state.service
+           └─432 /usr/sbin/alsactl -E HOME=/run/alsa -s -n 19 -c rdaemon
+
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Started Manage Sound Card State (restore and store).
+Dec 29 15:53:45 CRANKSHAFT-NG alsactl[432]: alsactl 1.1.8 daemon started
+Dec 29 15:53:45 CRANKSHAFT-NG alsactl[432]: /usr/sbin/alsactl: load_state:1683Cannot open /var/lib/alsa/asound.state for reading: No such file or directory
+Dec 29 15:53:45 CRANKSHAFT-NG alsactl[432]: Found hardware: "snd_rpi_i2s_car" "" "" "" ""
+Dec 29 15:53:45 CRANKSHAFT-NG alsactl[432]: Hardware is initialized using a generic method
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● auth-rpcgss-module.service - Kernel Module supporting RPCSEC_GSS
+   Loaded: loaded (/lib/systemd/system/auth-rpcgss-module.service; static; vendor preset: enabled)
+   Active: inactive (dead)
+Condition: start condition failed at Thu 2019-02-14 10:11:59 UTC; 7 years 10 months ago
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● avahi-daemon.service - Avahi mDNS/DNS-SD Stack
+   Loaded: loaded (/lib/systemd/system/avahi-daemon.service; enabled; vendor preset: enabled)
+   Active: active (running) since Tue 2026-12-29 15:53:46 UTC; 2min 16s ago
+ Main PID: 414 (avahi-daemon)
+   Status: "avahi-daemon 0.7 starting up."
+    Tasks: 2 (limit: 718)
+   CGroup: /system.slice/avahi-daemon.service
+           ├─414 avahi-daemon: running [CRANKSHAFT-NG.local]
+           └─451 avahi-daemon: chroot helper
+
+Dec 29 15:53:48 CRANKSHAFT-NG avahi-daemon[414]: Joining mDNS multicast group on interface wlan0.IPv4 with address 192.168.254.1.
+Dec 29 15:53:48 CRANKSHAFT-NG avahi-daemon[414]: New relevant interface wlan0.IPv4 for mDNS.
+Dec 29 15:53:48 CRANKSHAFT-NG avahi-daemon[414]: Registering new address record for 192.168.254.1 on wlan0.IPv4.
+Dec 29 15:53:48 CRANKSHAFT-NG avahi-daemon[414]: Withdrawing address record for 192.168.254.1 on wlan0.
+Dec 29 15:53:48 CRANKSHAFT-NG avahi-daemon[414]: Leaving mDNS multicast group on interface wlan0.IPv4 with address 192.168.254.1.
+Dec 29 15:53:48 CRANKSHAFT-NG avahi-daemon[414]: Interface wlan0.IPv4 no longer relevant for mDNS.
+Dec 29 15:53:48 CRANKSHAFT-NG avahi-daemon[414]: Joining mDNS multicast group on interface wlan0.IPv4 with address 192.168.254.1.
+Dec 29 15:53:48 CRANKSHAFT-NG avahi-daemon[414]: New relevant interface wlan0.IPv4 for mDNS.
+Dec 29 15:53:48 CRANKSHAFT-NG avahi-daemon[414]: Registering new address record for 192.168.254.1 on wlan0.IPv4.
+Dec 29 15:54:29 CRANKSHAFT-NG avahi-daemon[414]: Registering new address record for 169.254.11.26 on wlan0.IPv4.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● bluetooth.service - Bluetooth service
+   Loaded: loaded (/lib/systemd/system/bluetooth.service; enabled; vendor preset: enabled)
+   Active: active (running) since Tue 2026-12-29 15:53:47 UTC; 2min 14s ago
+     Docs: man:bluetoothd(8)
+ Main PID: 630 (bluetoothd)
+   Status: "Running"
+    Tasks: 1 (limit: 718)
+   CGroup: /system.slice/bluetooth.service
+           └─630 /usr/lib/bluetooth/bluetoothd
+
+Dec 29 15:53:46 CRANKSHAFT-NG systemd[1]: Starting Bluetooth service...
+Dec 29 15:53:47 CRANKSHAFT-NG bluetoothd[630]: Bluetooth daemon 5.50
+Dec 29 15:53:47 CRANKSHAFT-NG systemd[1]: Started Bluetooth service.
+Dec 29 15:53:47 CRANKSHAFT-NG bluetoothd[630]: Starting SDP server
+Dec 29 15:53:47 CRANKSHAFT-NG bluetoothd[630]: Bluetooth management interface 1.18 initialized
+Dec 29 15:53:47 CRANKSHAFT-NG bluetoothd[630]: Sap driver initialization failed.
+Dec 29 15:53:47 CRANKSHAFT-NG bluetoothd[630]: sap-server: Operation not permitted (1)
+Dec 29 15:53:47 CRANKSHAFT-NG bluetoothd[630]: Failed to set privacy: Rejected (0x0b)
+Dec 29 15:53:48 CRANKSHAFT-NG bluetoothd[630]: Endpoint registered: sender=:1.15 path=/MediaEndpoint/A2DPSource
+Dec 29 15:53:48 CRANKSHAFT-NG bluetoothd[630]: Endpoint registered: sender=:1.15 path=/MediaEndpoint/A2DPSink
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● bthelper@hci0.service - Raspberry Pi bluetooth helper
+   Loaded: loaded (/lib/systemd/system/bthelper@.service; static; vendor preset: enabled)
+   Active: active (exited) since Tue 2026-12-29 15:53:46 UTC; 2min 15s ago
+ Main PID: 591 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 718)
+   CGroup: /system.slice/system-bthelper.slice/bthelper@hci0.service
+
+Dec 29 15:53:46 CRANKSHAFT-NG systemd[1]: Starting Raspberry Pi bluetooth helper...
+Dec 29 15:53:46 CRANKSHAFT-NG bthelper[591]: Raspberry Pi BDADDR already set
+Dec 29 15:53:46 CRANKSHAFT-NG systemd[1]: Started Raspberry Pi bluetooth helper.
+Dec 29 15:53:51 CRANKSHAFT-NG bthelper[591]: Changing power off succeeded
+Dec 29 15:53:51 CRANKSHAFT-NG bthelper[591]: [CHG] Controller B8:27:EB:45:E2:96 Powered: no
+Dec 29 15:53:51 CRANKSHAFT-NG bthelper[591]: [CHG] Controller B8:27:EB:45:E2:96 Discovering: no
+Dec 29 15:53:51 CRANKSHAFT-NG bthelper[591]: [CHG] Controller B8:27:EB:45:E2:96 Class: 0x00000000
+Dec 29 15:53:51 CRANKSHAFT-NG bthelper[591]: [CHG] Controller B8:27:EB:45:E2:96 Class: 0x002c0000
+Dec 29 15:53:51 CRANKSHAFT-NG bthelper[591]: Changing power on succeeded
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● console-setup.service - Set console font and keymap
+   Loaded: loaded (/lib/systemd/system/console-setup.service; enabled; vendor preset: enabled)
+   Active: active (exited) since Tue 2026-12-29 15:53:45 UTC; 2min 17s ago
+ Main PID: 314 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 718)
+   CGroup: /system.slice/console-setup.service
+
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Starting Set console font and keymap...
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Started Set console font and keymap.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● cpufrequtils.service - LSB: set CPUFreq kernel parameters
+   Loaded: loaded (/etc/init.d/cpufrequtils; generated)
+   Active: active (exited) since Tue 2026-12-29 15:54:20 UTC; 1min 41s ago
+     Docs: man:systemd-sysv-generator(8)
+    Tasks: 0 (limit: 718)
+   CGroup: /system.slice/cpufrequtils.service
+
+Dec 29 15:54:20 CRANKSHAFT-NG systemd[1]: Starting LSB: set CPUFreq kernel parameters...
+Dec 29 15:54:20 CRANKSHAFT-NG cpufrequtils[1423]: CPUFreq Utilities: Setting performance CPUFreq governor...CPU0...CPU1...CPU2...CPU3...done.
+Dec 29 15:54:20 CRANKSHAFT-NG systemd[1]: Started LSB: set CPUFreq kernel parameters.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● cron.service - Regular background program processing daemon
+   Loaded: loaded (/lib/systemd/system/cron.service; enabled; vendor preset: enabled)
+   Active: active (running) since Tue 2026-12-29 15:53:45 UTC; 2min 17s ago
+     Docs: man:cron(8)
+ Main PID: 356 (cron)
+    Tasks: 1 (limit: 718)
+   CGroup: /system.slice/cron.service
+           └─356 /usr/sbin/cron -f
+
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Started Regular background program processing daemon.
+Dec 29 15:53:45 CRANKSHAFT-NG cron[356]: (CRON) INFO (pidfile fd = 3)
+Dec 29 15:53:45 CRANKSHAFT-NG cron[356]: /var/spool/cron: No such file or directory
+Dec 29 15:53:45 CRANKSHAFT-NG cron[356]: /var/spool/cron: created
+Dec 29 15:53:45 CRANKSHAFT-NG cron[356]: crontabs: No such file or directory
+Dec 29 15:53:45 CRANKSHAFT-NG cron[356]: crontabs: created
+Dec 29 15:53:45 CRANKSHAFT-NG cron[356]: crontabs: chowned
+Dec 29 15:53:45 CRANKSHAFT-NG cron[356]: (CRON) INFO (Running @reboot jobs)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● cups-browsed.service - Make remote CUPS printers available locally
+   Loaded: loaded (/lib/systemd/system/cups-browsed.service; enabled; vendor preset: enabled)
+   Active: active (running) since Tue 2026-12-29 15:53:46 UTC; 2min 16s ago
+ Main PID: 593 (cups-browsed)
+    Tasks: 3 (limit: 718)
+   CGroup: /system.slice/cups-browsed.service
+           └─593 /usr/sbin/cups-browsed
+
+Dec 29 15:53:46 CRANKSHAFT-NG systemd[1]: Started Make remote CUPS printers available locally.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● cups.service - CUPS Scheduler
+   Loaded: loaded (/lib/systemd/system/cups.service; enabled; vendor preset: enabled)
+   Active: active (running) since Tue 2026-12-29 15:53:45 UTC; 2min 17s ago
+     Docs: man:cupsd(8)
+ Main PID: 373 (cupsd)
+    Tasks: 6 (limit: 718)
+   CGroup: /system.slice/cups.service
+           ├─373 /usr/sbin/cupsd -l
+           ├─526 /usr/lib/cups/notifier/dbus dbus://
+           ├─527 /usr/lib/cups/notifier/dbus dbus://
+           ├─528 /usr/lib/cups/notifier/dbus dbus://
+           ├─530 /usr/lib/cups/notifier/dbus dbus://
+           └─556 /usr/lib/cups/notifier/dbus dbus://
+
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Started CUPS Scheduler.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● dbus.service - D-Bus System Message Bus
+   Loaded: loaded (/lib/systemd/system/dbus.service; static; vendor preset: enabled)
+   Active: active (running) since Tue 2026-12-29 15:53:45 UTC; 2min 17s ago
+     Docs: man:dbus-daemon(1)
+ Main PID: 353 (dbus-daemon)
+    Tasks: 1 (limit: 718)
+   CGroup: /system.slice/dbus.service
+           └─353 /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Started D-Bus System Message Bus.
+Dec 29 15:53:47 CRANKSHAFT-NG dbus-daemon[353]: [system] Activating via systemd: service name='org.freedesktop.hostname1' unit='dbus-org.freedesktop.hostname1.service' requested by ':1.13' (uid=0 pid=630 comm="/usr/lib/bluetooth/bluetoothd ")
+Dec 29 15:53:48 CRANKSHAFT-NG dbus-daemon[353]: [system] Successfully activated service 'org.freedesktop.hostname1'
+Dec 29 15:55:51 CRANKSHAFT-NG dbus-daemon[353]: [system] Activating via systemd: service name='org.freedesktop.hostname1' unit='dbus-org.freedesktop.hostname1.service' requested by ':1.27' (uid=0 pid=1905 comm="/usr/bin/systemd-analyze plot ")
+Dec 29 15:55:51 CRANKSHAFT-NG dbus-daemon[353]: [system] Successfully activated service 'org.freedesktop.hostname1'
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● dhcpcd.service - dhcpcd on all interfaces
+   Loaded: loaded (/lib/systemd/system/dhcpcd.service; enabled; vendor preset: enabled)
+  Drop-In: /etc/systemd/system/dhcpcd.service.d
+           └─wait.conf
+   Active: active (running) since Tue 2026-12-29 15:54:17 UTC; 1min 44s ago
+ Main PID: 1277 (dhcpcd)
+    Tasks: 1 (limit: 718)
+   CGroup: /system.slice/dhcpcd.service
+           └─1277 /sbin/dhcpcd -q -w
+
+Dec 29 15:54:19 CRANKSHAFT-NG dhcpcd[1277]: wlan0: IAID 01:f5:9a:82
+Dec 29 15:54:19 CRANKSHAFT-NG dhcpcd[1277]: wlan0: adding address fe80::f228:35cc:9261:773e
+Dec 29 15:54:19 CRANKSHAFT-NG dhcpcd[1277]: ipv6_addaddr1: Operation not supported
+Dec 29 15:54:19 CRANKSHAFT-NG dhcpcd[1277]: wlan0: soliciting an IPv6 router
+Dec 29 15:54:19 CRANKSHAFT-NG dhcpcd[1277]: ipv6nd_startrs1: Address family not supported by protocol
+Dec 29 15:54:19 CRANKSHAFT-NG dhcpcd[1277]: wlan0: soliciting a DHCP lease
+Dec 29 15:54:24 CRANKSHAFT-NG dhcpcd[1277]: wlan0: probing for an IPv4LL address
+Dec 29 15:54:29 CRANKSHAFT-NG dhcpcd[1277]: wlan0: using IPv4LL address 169.254.11.26
+Dec 29 15:54:29 CRANKSHAFT-NG dhcpcd[1277]: wlan0: adding route to 169.254.0.0/16
+Dec 29 15:54:29 CRANKSHAFT-NG dhcpcd[1277]: wlan0: adding default route
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● disable-led.service - Disables the LED
+   Loaded: loaded (/etc/systemd/system/disable-led.service; enabled; vendor preset: enabled)
+   Active: active (exited) since Tue 2026-12-29 15:54:20 UTC; 1min 42s ago
+ Main PID: 1437 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 718)
+   CGroup: /system.slice/disable-led.service
+
+Dec 29 15:54:20 CRANKSHAFT-NG systemd[1]: Starting Disables the LED...
+Dec 29 15:54:20 CRANKSHAFT-NG sudo[1440]:     root : TTY=unknown ; PWD=/ ; USER=root ; COMMAND=/usr/bin/tee /sys/class/leds/led0/brightness
+Dec 29 15:54:20 CRANKSHAFT-NG sudo[1440]: pam_unix(sudo:session): session opened for user root by (uid=0)
+Dec 29 15:54:20 CRANKSHAFT-NG sudo[1440]: pam_unix(sudo:session): session closed for user root
+Dec 29 15:54:20 CRANKSHAFT-NG systemd[1]: Started Disables the LED.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● dnsmasq.service - dnsmasq - A lightweight DHCP and caching DNS server
+   Loaded: loaded (/lib/systemd/system/dnsmasq.service; disabled; vendor preset: enabled)
+   Active: active (running) since Tue 2026-12-29 15:54:18 UTC; 1min 44s ago
+ Main PID: 1319 (dnsmasq)
+    Tasks: 1 (limit: 718)
+   CGroup: /system.slice/dnsmasq.service
+           └─1319 /usr/sbin/dnsmasq -x /run/dnsmasq/dnsmasq.pid -u dnsmasq -r /run/dnsmasq/resolv.conf -7 /etc/dnsmasq.d,.dpkg-dist,.dpkg-old,.dpkg-new --local-service
+
+Dec 29 15:54:17 CRANKSHAFT-NG systemd[1]: Starting dnsmasq - A lightweight DHCP and caching DNS server...
+Dec 29 15:54:17 CRANKSHAFT-NG dnsmasq[1278]: dnsmasq: syntax check OK.
+Dec 29 15:54:18 CRANKSHAFT-NG systemd[1]: Started dnsmasq - A lightweight DHCP and caching DNS server.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● dundee.service - DUN service
+   Loaded: loaded (/lib/systemd/system/dundee.service; enabled; vendor preset: enabled)
+   Active: active (running) since Tue 2026-12-29 15:53:46 UTC; 2min 17s ago
+ Main PID: 364 (dundee)
+    Tasks: 1 (limit: 718)
+   CGroup: /system.slice/dundee.service
+           └─364 /usr/sbin/dundee -n
+
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Starting DUN service...
+Dec 29 15:53:45 CRANKSHAFT-NG dundee[364]: oFono version 1.21
+Dec 29 15:53:46 CRANKSHAFT-NG systemd[1]: Started DUN service.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● emergency.service - Emergency Shell
+   Loaded: loaded (/lib/systemd/system/emergency.service; static; vendor preset: enabled)
+   Active: inactive (dead)
+     Docs: man:sulogin(8)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● fake-hwclock.service - Restore / save the current clock
+   Loaded: loaded (/lib/systemd/system/fake-hwclock.service; enabled; vendor preset: enabled)
+   Active: active (exited) since Tue 2026-12-29 15:53:42 UTC; 2min 21s ago
+     Docs: man:fake-hwclock(8)
+ Main PID: 108 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 718)
+   CGroup: /system.slice/fake-hwclock.service
+
+Dec 29 15:53:42 CRANKSHAFT-NG fake-hwclock[108]: Tue 29 Dec 15:53:42 UTC 2026
+Warning: Journal has been rotated since unit was started. Log output is incomplete or unavailable.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● getty-static.service - getty on tty2-tty6 if dbus and logind are not available
+   Loaded: loaded (/lib/systemd/system/getty-static.service; static; vendor preset: enabled)
+   Active: inactive (dead)
+Condition: start condition failed at Tue 2026-12-29 15:53:45 UTC; 2min 17s ago
+
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Condition check resulted in getty on tty2-tty6 if dbus and logind are not available being skipped.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● getty@tty1.service - Getty on tty1
+   Loaded: loaded (/lib/systemd/system/getty@.service; enabled; vendor preset: enabled)
+  Drop-In: /etc/systemd/system/getty@tty1.service.d
+           └─noclear.conf
+   Active: inactive (dead)
+     Docs: man:agetty(8)
+           man:systemd-getty-generator(8)
+           http://0pointer.de/blog/projects/serial-console.html
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● getty@tty3.service - Getty on tty3
+   Loaded: loaded (/lib/systemd/system/getty@.service; enabled; vendor preset: enabled)
+  Drop-In: /etc/systemd/system/getty@tty3.service.d
+           └─noclear.conf
+   Active: active (running) since Tue 2026-12-29 15:54:20 UTC; 1min 42s ago
+     Docs: man:agetty(8)
+           man:systemd-getty-generator(8)
+           http://0pointer.de/blog/projects/serial-console.html
+ Main PID: 1425 (agetty)
+    Tasks: 1 (limit: 718)
+   CGroup: /system.slice/system-getty.slice/getty@tty3.service
+           └─1425 /sbin/agetty -o -p -- \u --noclear tty3 linux
+
+Dec 29 15:54:20 CRANKSHAFT-NG systemd[1]: Started Getty on tty3.
+Dec 29 15:55:59 CRANKSHAFT-NG systemd[1]: getty@tty3.service: Current command vanished from the unit file, execution of the command list won't be resumed.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● hciuart.service - Configure Bluetooth Modems connected by UART
+   Loaded: loaded (/lib/systemd/system/hciuart.service; enabled; vendor preset: enabled)
+   Active: active (running) since Tue 2026-12-29 15:53:46 UTC; 2min 17s ago
+ Main PID: 537 (hciattach)
+    Tasks: 1 (limit: 718)
+   CGroup: /system.slice/hciuart.service
+           └─537 /usr/bin/hciattach /dev/serial1 bcm43xx 3000000 flow - b8:27:eb:45:e2:96
+
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Starting Configure Bluetooth Modems connected by UART...
+Dec 29 15:53:45 CRANKSHAFT-NG btuart[398]: Cannot open directory '/etc/firmware': No such file or directory
+Dec 29 15:53:45 CRANKSHAFT-NG btuart[398]: Patch not found, continue anyway
+Dec 29 15:53:46 CRANKSHAFT-NG btuart[398]: bcm43xx_init
+Dec 29 15:53:46 CRANKSHAFT-NG btuart[398]: Set BDADDR UART: b8:27:eb:45:e2:96
+Dec 29 15:53:46 CRANKSHAFT-NG btuart[398]: Set Controller UART speed to 3000000 bit/s
+Dec 29 15:53:46 CRANKSHAFT-NG btuart[398]: Device setup complete
+Dec 29 15:53:46 CRANKSHAFT-NG systemd[1]: Started Configure Bluetooth Modems connected by UART.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● hostapd.service - Advanced IEEE 802.11 AP and IEEE 802.1X/WPA/WPA2/EAP Authenticator
+   Loaded: loaded (/lib/systemd/system/hostapd.service; disabled; vendor preset: enabled)
+   Active: active (running) since Tue 2026-12-29 15:54:18 UTC; 1min 44s ago
+ Main PID: 1368 (hostapd)
+    Tasks: 1 (limit: 718)
+   CGroup: /system.slice/hostapd.service
+           └─1368 /usr/sbin/hostapd -B -P /run/hostapd.pid -B /etc/hostapd/hostapd.conf
+
+Dec 29 15:54:18 CRANKSHAFT-NG systemd[1]: Starting Advanced IEEE 802.11 AP and IEEE 802.1X/WPA/WPA2/EAP Authenticator...
+Dec 29 15:54:18 CRANKSHAFT-NG hostapd[1367]: Configuration file: /etc/hostapd/hostapd.conf
+Dec 29 15:54:18 CRANKSHAFT-NG hostapd[1367]: wlan0: interface state UNINITIALIZED->COUNTRY_UPDATE
+Dec 29 15:54:18 CRANKSHAFT-NG systemd[1]: Started Advanced IEEE 802.11 AP and IEEE 802.1X/WPA/WPA2/EAP Authenticator.
+Dec 29 15:54:50 CRANKSHAFT-NG hostapd[1368]: wlan0: STA ea:ca:41:10:45:0a IEEE 802.11: associated
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● ifupdown-pre.service - Helper to synchronize boot up for ifupdown
+   Loaded: loaded (/lib/systemd/system/ifupdown-pre.service; static; vendor preset: enabled)
+   Active: active (exited) since Tue 2026-12-29 15:53:42 UTC; 2min 21s ago
+ Main PID: 145 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 718)
+   CGroup: /system.slice/ifupdown-pre.service
+
+Dec 29 15:53:42 CRANKSHAFT-NG systemd[1]: Starting Helper to synchronize boot up for ifupdown...
+Dec 29 15:53:42 CRANKSHAFT-NG systemd[1]: Started Helper to synchronize boot up for ifupdown.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● keyboard-setup.service - Set the console keyboard layout
+   Loaded: loaded (/lib/systemd/system/keyboard-setup.service; enabled; vendor preset: enabled)
+   Active: active (exited) since Tue 2026-12-29 15:53:42 UTC; 2min 21s ago
+ Main PID: 116 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 718)
+   CGroup: /system.slice/keyboard-setup.service
+
+Dec 29 15:53:42 CRANKSHAFT-NG systemd[1]: Started Set the console keyboard layout.
+Warning: Journal has been rotated since unit was started. Log output is incomplete or unavailable.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● kmod-static-nodes.service - Create list of required static device nodes for the current kernel
+   Loaded: loaded (/lib/systemd/system/kmod-static-nodes.service; static; vendor preset: enabled)
+   Active: active (exited) since Thu 2019-02-14 10:11:59 UTC; 7 years 10 months ago
+ Main PID: 107 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 718)
+   CGroup: /system.slice/kmod-static-nodes.service
+
+Warning: Journal has been rotated since unit was started. Log output is incomplete or unavailable.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● loadcpufreq.service - LSB: Load kernel modules needed to enable cpufreq scaling
+   Loaded: loaded (/etc/init.d/loadcpufreq; generated)
+   Active: active (exited) since Tue 2026-12-29 15:53:46 UTC; 2min 17s ago
+     Docs: man:systemd-sysv-generator(8)
+    Tasks: 0 (limit: 718)
+   CGroup: /system.slice/loadcpufreq.service
+
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Starting LSB: Load kernel modules needed to enable cpufreq scaling...
+Dec 29 15:53:46 CRANKSHAFT-NG loadcpufreq[371]: Loading cpufreq kernel modules...done (none).
+Dec 29 15:53:46 CRANKSHAFT-NG systemd[1]: Started LSB: Load kernel modules needed to enable cpufreq scaling.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● logrotate.service - Rotate log files
+   Loaded: loaded (/lib/systemd/system/logrotate.service; static; vendor preset: enabled)
+   Active: inactive (dead)
+     Docs: man:logrotate(8)
+           man:logrotate.conf(5)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● man-db.service - Daily man-db regeneration
+   Loaded: loaded (/lib/systemd/system/man-db.service; static; vendor preset: enabled)
+   Active: inactive (dead)
+     Docs: man:mandb(8)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● networking.service - Raise network interfaces
+   Loaded: loaded (/lib/systemd/system/networking.service; enabled; vendor preset: enabled)
+   Active: active (exited) since Tue 2026-12-29 15:53:45 UTC; 2min 18s ago
+     Docs: man:interfaces(5)
+ Main PID: 316 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 718)
+   CGroup: /system.slice/networking.service
+
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Starting Raise network interfaces...
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Started Raise network interfaces.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● nfs-config.service - Preprocess NFS configuration
+   Loaded: loaded (/lib/systemd/system/nfs-config.service; static; vendor preset: enabled)
+   Active: inactive (dead) since Tue 2026-12-29 15:53:45 UTC; 2min 18s ago
+ Main PID: 318 (code=exited, status=0/SUCCESS)
+
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Starting Preprocess NFS configuration...
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: nfs-config.service: Succeeded.
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Started Preprocess NFS configuration.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● nfs-utils.service - NFS server and client services
+   Loaded: loaded (/lib/systemd/system/nfs-utils.service; static; vendor preset: enabled)
+   Active: inactive (dead)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● ntp.service - Network Time Service
+   Loaded: loaded (/lib/systemd/system/ntp.service; enabled; vendor preset: enabled)
+   Active: active (running) since Tue 2026-12-29 15:54:18 UTC; 1min 46s ago
+     Docs: man:ntpd(8)
+ Main PID: 1304 (ntpd)
+    Tasks: 2 (limit: 718)
+   CGroup: /system.slice/ntp.service
+           └─1304 /usr/sbin/ntpd -p /var/run/ntpd.pid -g -u 110:114
+
+Dec 29 15:54:19 CRANKSHAFT-NG ntpd[1304]: error resolving pool 0.debian.pool.ntp.org: Temporary failure in name resolution (-3)
+Dec 29 15:54:20 CRANKSHAFT-NG ntpd[1304]: error resolving pool 1.debian.pool.ntp.org: Temporary failure in name resolution (-3)
+Dec 29 15:54:21 CRANKSHAFT-NG ntpd[1304]: error resolving pool 2.debian.pool.ntp.org: Temporary failure in name resolution (-3)
+Dec 29 15:54:22 CRANKSHAFT-NG ntpd[1304]: error resolving pool 3.debian.pool.ntp.org: Temporary failure in name resolution (-3)
+Dec 29 15:54:31 CRANKSHAFT-NG ntpd[1304]: Listen normally on 3 wlan0 169.254.11.26:123
+Dec 29 15:54:31 CRANKSHAFT-NG ntpd[1304]: new interface(s) found: waking up resolver
+Dec 29 15:55:24 CRANKSHAFT-NG ntpd[1304]: error resolving pool 0.debian.pool.ntp.org: Temporary failure in name resolution (-3)
+Dec 29 15:55:25 CRANKSHAFT-NG ntpd[1304]: error resolving pool 2.debian.pool.ntp.org: Temporary failure in name resolution (-3)
+Dec 29 15:55:26 CRANKSHAFT-NG ntpd[1304]: error resolving pool 1.debian.pool.ntp.org: Temporary failure in name resolution (-3)
+Dec 29 15:55:27 CRANKSHAFT-NG ntpd[1304]: error resolving pool 3.debian.pool.ntp.org: Temporary failure in name resolution (-3)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● ofono.service - Telephony service
+   Loaded: loaded (/lib/systemd/system/ofono.service; enabled; vendor preset: enabled)
+   Active: active (running) since Tue 2026-12-29 15:53:46 UTC; 2min 18s ago
+ Main PID: 394 (ofonod)
+    Tasks: 1 (limit: 718)
+   CGroup: /system.slice/ofono.service
+           └─394 /usr/sbin/ofonod -n
+
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Starting Telephony service...
+Dec 29 15:53:45 CRANKSHAFT-NG ofonod[394]: oFono version 1.21
+Dec 29 15:53:46 CRANKSHAFT-NG systemd[1]: Started Telephony service.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● plymouth-poweroff.service - Show Plymouth Power Off Screen
+   Loaded: loaded (/lib/systemd/system/plymouth-poweroff.service; static; vendor preset: enabled)
+   Active: inactive (dead)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● plymouth-quit-wait.service - Hold until boot process finishes up
+   Loaded: loaded (/lib/systemd/system/plymouth-quit-wait.service; static; vendor preset: enabled)
+   Active: inactive (dead) since Tue 2026-12-29 15:54:20 UTC; 1min 44s ago
+ Main PID: 1422 (code=exited, status=0/SUCCESS)
+
+Dec 29 15:54:20 CRANKSHAFT-NG systemd[1]: Starting Hold until boot process finishes up...
+Dec 29 15:54:20 CRANKSHAFT-NG systemd[1]: plymouth-quit-wait.service: Succeeded.
+Dec 29 15:54:20 CRANKSHAFT-NG systemd[1]: Started Hold until boot process finishes up.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● plymouth-quit.service - Terminate Plymouth Boot Screen
+   Loaded: loaded (/lib/systemd/system/plymouth-quit.service; static; vendor preset: enabled)
+   Active: inactive (dead)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● plymouth-read-write.service - Tell Plymouth To Write Out Runtime Data
+   Loaded: loaded (/lib/systemd/system/plymouth-read-write.service; static; vendor preset: enabled)
+   Active: inactive (dead) since Tue 2026-12-29 15:53:45 UTC; 2min 19s ago
+ Main PID: 313 (code=exited, status=0/SUCCESS)
+
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Starting Tell Plymouth To Write Out Runtime Data...
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: plymouth-read-write.service: Succeeded.
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Started Tell Plymouth To Write Out Runtime Data.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● plymouth-reboot.service - Show Plymouth Reboot Screen
+   Loaded: loaded (/lib/systemd/system/plymouth-reboot.service; static; vendor preset: enabled)
+   Active: inactive (dead)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● plymouth-start.service - Show Plymouth Boot Screen
+   Loaded: loaded (/lib/systemd/system/plymouth-start.service; static; vendor preset: enabled)
+   Active: inactive (dead) since Tue 2026-12-29 15:53:47 UTC; 2min 17s ago
+ Main PID: 181 (code=exited, status=0/SUCCESS)
+
+Dec 29 15:53:42 CRANKSHAFT-NG systemd[1]: Starting Show Plymouth Boot Screen...
+Dec 29 15:53:42 CRANKSHAFT-NG systemd[1]: Started Show Plymouth Boot Screen.
+Dec 29 15:53:47 CRANKSHAFT-NG systemd[1]: plymouth-start.service: Succeeded.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● raspberrypi-net-mods.service - Copy user wpa_supplicant.conf
+   Loaded: loaded (/lib/systemd/system/raspberrypi-net-mods.service; enabled; vendor preset: enabled)
+   Active: inactive (dead)
+Condition: start condition failed at Tue 2026-12-29 15:53:45 UTC; 2min 19s ago
+
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Condition check resulted in Copy user wpa_supplicant.conf being skipped.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● rc-local.service - /etc/rc.local Compatibility
+   Loaded: loaded (/lib/systemd/system/rc-local.service; enabled-runtime; vendor preset: enabled)
+  Drop-In: /usr/lib/systemd/system/rc-local.service.d
+           └─debian.conf
+           /etc/systemd/system/rc-local.service.d
+           └─ttyoutput.conf
+   Active: active (running) since Tue 2026-12-29 15:54:20 UTC; 1min 44s ago
+     Docs: man:systemd-rc-local-generator(8)
+    Tasks: 2 (limit: 718)
+   CGroup: /system.slice/rc-local.service
+           ├─1421 sudo DISPLAY=:0 python3.7 /boot/crankshaft/openauto_controller-noncam.py
+           └─1424 python3.7 /boot/crankshaft/openauto_controller-noncam.py
+
+Dec 29 15:54:18 CRANKSHAFT-NG sudo[1303]: pam_unix(sudo:session): session closed for user root
+Dec 29 15:54:18 CRANKSHAFT-NG sudo[1307]:     root : TTY=unknown ; PWD=/ ; USER=root ; COMMAND=/usr/bin/sed -i s/^\(wpa_passphrase\s*=\s*\).*$/\11234567890/ /etc/hostapd/hostapd.conf
+Dec 29 15:54:18 CRANKSHAFT-NG sudo[1307]: pam_unix(sudo:session): session opened for user root by (uid=0)
+Dec 29 15:54:18 CRANKSHAFT-NG sudo[1307]: pam_unix(sudo:session): session closed for user root
+Dec 29 15:54:19 CRANKSHAFT-NG sudo[1385]:     root : TTY=unknown ; PWD=/ ; USER=root ; COMMAND=/usr/sbin/iwconfig wlan0 txpower 10
+Dec 29 15:54:19 CRANKSHAFT-NG sudo[1385]: pam_unix(sudo:session): session opened for user root by (uid=0)
+Dec 29 15:54:19 CRANKSHAFT-NG sudo[1385]: pam_unix(sudo:session): session closed for user root
+Dec 29 15:54:20 CRANKSHAFT-NG systemd[1]: Started /etc/rc.local Compatibility.
+Dec 29 15:54:20 CRANKSHAFT-NG sudo[1421]:     root : TTY=unknown ; PWD=/ ; USER=root ; ENV=DISPLAY=:0 ; COMMAND=/usr/bin/python3.7 /boot/crankshaft/openauto_controller-noncam.py
+Dec 29 15:54:20 CRANKSHAFT-NG sudo[1421]: pam_unix(sudo:session): session opened for user root by (uid=0)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● regenerate_ssh_host_keys.service - Regenerate SSH host keys
+   Loaded: loaded (/lib/systemd/system/regenerate_ssh_host_keys.service; disabled; vendor preset: enabled)
+   Active: inactive (dead)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● rescue.service - Rescue Shell
+   Loaded: loaded (/lib/systemd/system/rescue.service; static; vendor preset: enabled)
+   Active: inactive (dead)
+     Docs: man:sulogin(8)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● rng-tools.service
+   Loaded: loaded (/etc/init.d/rng-tools; generated)
+   Active: active (running) since Tue 2026-12-29 15:53:45 UTC; 2min 19s ago
+     Docs: man:systemd-sysv-generator(8)
+    Tasks: 4 (limit: 718)
+   CGroup: /system.slice/rng-tools.service
+           └─374 /usr/sbin/rngd -r /dev/hwrng
+
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Starting rng-tools.service...
+Dec 29 15:53:45 CRANKSHAFT-NG rng-tools[358]: Starting Hardware RNG entropy gatherer daemon: rngd.
+Dec 29 15:53:45 CRANKSHAFT-NG rngd[374]: rngd 2-unofficial-mt.14 starting up...
+Dec 29 15:53:45 CRANKSHAFT-NG rngd[374]: entropy feed to the kernel ready
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Started rng-tools.service.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● rpc-gssd.service - RPC security service for NFS client and server
+   Loaded: loaded (/lib/systemd/system/rpc-gssd.service; static; vendor preset: enabled)
+   Active: inactive (dead)
+Condition: start condition failed at Tue 2026-12-29 15:53:45 UTC; 2min 20s ago
+
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Condition check resulted in RPC security service for NFS client and server being skipped.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● rpc-svcgssd.service - RPC security service for NFS server
+   Loaded: loaded (/lib/systemd/system/rpc-svcgssd.service; static; vendor preset: enabled)
+   Active: inactive (dead)
+Condition: start condition failed at Tue 2026-12-29 15:53:45 UTC; 2min 20s ago
+
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Condition check resulted in RPC security service for NFS server being skipped.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● rpi-display-backlight.service - Turns off Raspberry Pi display backlight on shutdown/reboot
+   Loaded: loaded (/lib/systemd/system/rpi-display-backlight.service; enabled; vendor preset: enabled)
+   Active: inactive (dead)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● rpi-eeprom-update.service - Check for Raspberry Pi EEPROM updates
+   Loaded: loaded (/lib/systemd/system/rpi-eeprom-update.service; enabled; vendor preset: enabled)
+   Active: active (exited) since Tue 2026-12-29 15:53:45 UTC; 2min 19s ago
+ Main PID: 372 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 718)
+   CGroup: /system.slice/rpi-eeprom-update.service
+
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Starting Check for Raspberry Pi EEPROM updates...
+Dec 29 15:53:45 CRANKSHAFT-NG rpi-eeprom-update[372]: This tool only works with a Raspberry Pi 4
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Started Check for Raspberry Pi EEPROM updates.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● rsync.service - fast remote file copy program daemon
+   Loaded: loaded (/lib/systemd/system/rsync.service; enabled; vendor preset: enabled)
+   Active: inactive (dead)
+Condition: start condition failed at Tue 2026-12-29 15:54:17 UTC; 1min 47s ago
+     Docs: man:rsync(1)
+           man:rsyncd.conf(5)
+
+Dec 29 15:54:17 CRANKSHAFT-NG systemd[1]: Condition check resulted in fast remote file copy program daemon being skipped.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● rsyslog.service - System Logging Service
+   Loaded: loaded (/lib/systemd/system/rsyslog.service; enabled; vendor preset: enabled)
+   Active: active (running) since Tue 2026-12-29 15:53:45 UTC; 2min 19s ago
+     Docs: man:rsyslogd(8)
+           https://www.rsyslog.com/doc/
+ Main PID: 349 (rsyslogd)
+    Tasks: 4 (limit: 718)
+   CGroup: /system.slice/rsyslog.service
+           └─349 /usr/sbin/rsyslogd -n -iNONE
+
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Starting System Logging Service...
+Dec 29 15:53:45 CRANKSHAFT-NG rsyslogd[349]: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.1901.0]
+Dec 29 15:53:45 CRANKSHAFT-NG rsyslogd[349]:  [origin software="rsyslogd" swVersion="8.1901.0" x-pid="349" x-info="https://www.rsyslog.com"] start
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Started System Logging Service.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● ssh.service - OpenBSD Secure Shell server
+   Loaded: loaded (/lib/systemd/system/ssh.service; enabled; vendor preset: enabled)
+   Active: active (running) since Tue 2026-12-29 15:54:18 UTC; 1min 47s ago
+     Docs: man:sshd(8)
+           man:sshd_config(5)
+ Main PID: 1308 (sshd)
+    Tasks: 1 (limit: 718)
+   CGroup: /system.slice/ssh.service
+           └─1308 /usr/sbin/sshd -D
+
+Dec 29 15:54:17 CRANKSHAFT-NG systemd[1]: Starting OpenBSD Secure Shell server...
+Dec 29 15:54:18 CRANKSHAFT-NG sshd[1308]: Server listening on 0.0.0.0 port 22.
+Dec 29 15:54:18 CRANKSHAFT-NG systemd[1]: Started OpenBSD Secure Shell server.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● sshswitch.service - Turn on SSH if /boot/ssh is present
+   Loaded: loaded (/lib/systemd/system/sshswitch.service; enabled; vendor preset: enabled)
+   Active: inactive (dead)
+Condition: start condition failed at Tue 2026-12-29 15:53:45 UTC; 2min 20s ago
+
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Condition check resulted in Turn on SSH if /boot/ssh is present being skipped.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-ask-password-console.service - Dispatch Password Requests to Console
+   Loaded: loaded (/lib/systemd/system/systemd-ask-password-console.service; static; vendor preset: enabled)
+   Active: inactive (dead)
+     Docs: man:systemd-ask-password-console.service(8)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-ask-password-plymouth.service - Forward Password Requests to Plymouth
+   Loaded: loaded (/lib/systemd/system/systemd-ask-password-plymouth.service; static; vendor preset: enabled)
+   Active: inactive (dead)
+     Docs: http://www.freedesktop.org/wiki/Software/systemd/PasswordAgents
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-ask-password-wall.service - Forward Password Requests to Wall
+   Loaded: loaded (/lib/systemd/system/systemd-ask-password-wall.service; static; vendor preset: enabled)
+   Active: inactive (dead)
+     Docs: man:systemd-ask-password-console.service(8)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-binfmt.service - Set Up Additional Binary Formats
+   Loaded: loaded (/lib/systemd/system/systemd-binfmt.service; static; vendor preset: enabled)
+   Active: inactive (dead)
+Condition: start condition failed at Tue 2026-12-29 15:53:44 UTC; 2min 21s ago
+     Docs: man:systemd-binfmt.service(8)
+           man:binfmt.d(5)
+           https://www.kernel.org/doc/html/latest/admin-guide/binfmt-misc.html
+           https://www.freedesktop.org/wiki/Software/systemd/APIFileSystems
+
+Dec 29 15:53:44 CRANKSHAFT-NG systemd[1]: Condition check resulted in Set Up Additional Binary Formats being skipped.
+Dec 29 15:53:44 CRANKSHAFT-NG systemd[1]: Condition check resulted in Set Up Additional Binary Formats being skipped.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-fsck-root.service - File System Check on Root Device
+   Loaded: loaded (/lib/systemd/system/systemd-fsck-root.service; enabled-runtime; vendor preset: enabled)
+   Active: active (exited) since Tue 2026-12-29 15:53:42 UTC; 2min 23s ago
+     Docs: man:systemd-fsck-root.service(8)
+ Main PID: 130 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 718)
+   CGroup: /system.slice/systemd-fsck-root.service
+
+Dec 29 15:53:42 CRANKSHAFT-NG systemd-fsck[130]: e2fsck 1.44.5 (15-Dec-2018)
+Dec 29 15:53:42 CRANKSHAFT-NG systemd-fsck[130]: rootfs: clean, 138661/294336 files, 759373/1177472 blocks
+Dec 29 15:53:42 CRANKSHAFT-NG systemd[1]: Started File System Check on Root Device.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-fsck@dev-mmcblk0p1.service - File System Check on /dev/mmcblk0p1
+   Loaded: loaded (/lib/systemd/system/systemd-fsck@.service; static; vendor preset: enabled)
+   Active: active (exited) since Tue 2026-12-29 15:53:45 UTC; 2min 21s ago
+     Docs: man:systemd-fsck@.service(8)
+ Main PID: 261 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 718)
+   CGroup: /system.slice/system-systemd\x2dfsck.slice/systemd-fsck@dev-mmcblk0p1.service
+
+Dec 29 15:53:45 CRANKSHAFT-NG systemd-fsck[261]: 0x41: Dirty bit is set. Fs was not properly unmounted and some data may be corrupt.
+Dec 29 15:53:45 CRANKSHAFT-NG systemd-fsck[261]:  Automatically removing dirty bit.
+Dec 29 15:53:45 CRANKSHAFT-NG systemd-fsck[261]: /DashcamRecordings/0004/dashcam_2026.12.29_15.54.22.h264
+Dec 29 15:53:45 CRANKSHAFT-NG systemd-fsck[261]:   File size is 120354989 bytes, cluster chain length is > 120356864 bytes.
+Dec 29 15:53:45 CRANKSHAFT-NG systemd-fsck[261]:   Truncating file to 120354989 bytes.
+Dec 29 15:53:45 CRANKSHAFT-NG systemd-fsck[261]: Free cluster summary wrong (1282261 vs. really 1285131)
+Dec 29 15:53:45 CRANKSHAFT-NG systemd-fsck[261]:   Auto-correcting.
+Dec 29 15:53:45 CRANKSHAFT-NG systemd-fsck[261]: Performing changes.
+Dec 29 15:53:45 CRANKSHAFT-NG systemd-fsck[261]: /dev/mmcblk0p1: 326 files, 69447/1354578 clusters
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Started File System Check on /dev/mmcblk0p1.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-fsckd.service - File System Check Daemon to report status
+   Loaded: loaded (/lib/systemd/system/systemd-fsckd.service; static; vendor preset: enabled)
+   Active: inactive (dead) since Tue 2026-12-29 15:54:15 UTC; 1min 51s ago
+     Docs: man:systemd-fsckd.service(8)
+ Main PID: 137 (code=exited, status=0/SUCCESS)
+
+Dec 29 15:54:15 CRANKSHAFT-NG systemd[1]: systemd-fsckd.service: Succeeded.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-hostnamed.service - Hostname Service
+   Loaded: loaded (/lib/systemd/system/systemd-hostnamed.service; static; vendor preset: enabled)
+   Active: active (running) since Tue 2026-12-29 15:55:51 UTC; 14s ago
+     Docs: man:systemd-hostnamed.service(8)
+           man:hostname(5)
+           man:machine-info(5)
+           https://www.freedesktop.org/wiki/Software/systemd/hostnamed
+ Main PID: 1906 (systemd-hostnam)
+    Tasks: 1 (limit: 718)
+   CGroup: /system.slice/systemd-hostnamed.service
+           └─1906 /lib/systemd/systemd-hostnamed
+
+Dec 29 15:55:51 CRANKSHAFT-NG systemd[1]: Starting Hostname Service...
+Dec 29 15:55:51 CRANKSHAFT-NG systemd[1]: Started Hostname Service.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-hwdb-update.service - Rebuild Hardware Database
+   Loaded: loaded (/lib/systemd/system/systemd-hwdb-update.service; static; vendor preset: enabled)
+   Active: inactive (dead)
+Condition: start condition failed at Tue 2026-12-29 15:53:44 UTC; 2min 22s ago
+     Docs: man:hwdb(7)
+           man:systemd-hwdb(8)
+
+Dec 29 15:53:42 CRANKSHAFT-NG systemd[1]: Condition check resulted in Rebuild Hardware Database being skipped.
+Dec 29 15:53:44 CRANKSHAFT-NG systemd[1]: Condition check resulted in Rebuild Hardware Database being skipped.
+Dec 29 15:53:44 CRANKSHAFT-NG systemd[1]: Condition check resulted in Rebuild Hardware Database being skipped.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-initctl.service - initctl Compatibility Daemon
+   Loaded: loaded (/lib/systemd/system/systemd-initctl.service; static; vendor preset: enabled)
+   Active: inactive (dead)
+     Docs: man:systemd-initctl.service(8)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-journal-flush.service - Flush Journal to Persistent Storage
+   Loaded: loaded (/lib/systemd/system/systemd-journal-flush.service; static; vendor preset: enabled)
+   Active: active (exited) since Tue 2026-12-29 15:53:42 UTC; 2min 23s ago
+     Docs: man:systemd-journald.service(8)
+           man:journald.conf(5)
+ Main PID: 170 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 718)
+   CGroup: /system.slice/systemd-journal-flush.service
+
+Dec 29 15:53:42 CRANKSHAFT-NG systemd[1]: Starting Flush Journal to Persistent Storage...
+Dec 29 15:53:42 CRANKSHAFT-NG systemd[1]: Started Flush Journal to Persistent Storage.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-journald.service - Journal Service
+   Loaded: loaded (/lib/systemd/system/systemd-journald.service; static; vendor preset: enabled)
+   Active: active (running) since Tue 2026-12-29 15:53:42 UTC; 2min 24s ago
+     Docs: man:systemd-journald.service(8)
+           man:journald.conf(5)
+ Main PID: 113 (systemd-journal)
+   Status: "Processing requests..."
+    Tasks: 1 (limit: 718)
+   CGroup: /system.slice/systemd-journald.service
+           └─113 /lib/systemd/systemd-journald
+
+Dec 29 15:53:42 CRANKSHAFT-NG systemd-journald[113]: Journal started
+Dec 29 15:53:42 CRANKSHAFT-NG systemd-journald[113]: Runtime journal (/run/log/journal/490f9d344746407cb24d4bba8fc01f76) is 4.5M, max 18.2M, 13.6M free.
+Dec 29 15:53:42 CRANKSHAFT-NG systemd-journald[113]: Runtime journal (/run/log/journal/490f9d344746407cb24d4bba8fc01f76) is 4.5M, max 18.2M, 13.6M free.
+Warning: Journal has been rotated since unit was started. Log output is incomplete or unavailable.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-logind.service - Login Service
+   Loaded: loaded (/lib/systemd/system/systemd-logind.service; static; vendor preset: enabled)
+   Active: active (running) since Tue 2026-12-29 15:53:45 UTC; 2min 20s ago
+     Docs: man:systemd-logind.service(8)
+           man:logind.conf(5)
+           https://www.freedesktop.org/wiki/Software/systemd/logind
+           https://www.freedesktop.org/wiki/Software/systemd/multiseat
+ Main PID: 417 (systemd-logind)
+   Status: "Processing requests..."
+    Tasks: 1 (limit: 718)
+   CGroup: /system.slice/systemd-logind.service
+           └─417 /lib/systemd/systemd-logind
+
+Dec 29 15:53:45 CRANKSHAFT-NG systemd-logind[417]: Watching system buttons on /dev/input/event2 (Logitech USB Receiver Consumer Control)
+Dec 29 15:53:45 CRANKSHAFT-NG systemd-logind[417]: Watching system buttons on /dev/input/event3 (Logitech USB Receiver System Control)
+Dec 29 15:53:45 CRANKSHAFT-NG systemd-logind[417]: New seat seat0.
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Started Login Service.
+Dec 29 15:53:48 CRANKSHAFT-NG systemd-logind[417]: Watching system buttons on /dev/input/event6 (SONiX USB DEVICE)
+Dec 29 15:53:48 CRANKSHAFT-NG systemd-logind[417]: Watching system buttons on /dev/input/event7 (SONiX USB DEVICE Keyboard)
+Dec 29 15:53:48 CRANKSHAFT-NG systemd-logind[417]: Watching system buttons on /dev/input/event14 (Baseus Editor Lite)
+Dec 29 15:53:48 CRANKSHAFT-NG systemd-logind[417]: Watching system buttons on /dev/input/event12 (Baseus Editor Lite Consumer Control)
+Dec 29 15:53:48 CRANKSHAFT-NG systemd-logind[417]: Watching system buttons on /dev/input/event13 (Baseus Editor Lite System Control)
+Dec 29 15:53:48 CRANKSHAFT-NG systemd-logind[417]: Watching system buttons on /dev/input/event9 (SONiX USB DEVICE Consumer Control)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-machine-id-commit.service - Commit a transient machine-id on disk
+   Loaded: loaded (/lib/systemd/system/systemd-machine-id-commit.service; static; vendor preset: enabled)
+   Active: inactive (dead)
+Condition: start condition failed at Tue 2026-12-29 15:53:45 UTC; 2min 21s ago
+     Docs: man:systemd-machine-id-commit.service(8)
+
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Condition check resulted in Commit a transient machine-id on disk being skipped.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-modules-load.service - Load Kernel Modules
+   Loaded: loaded (/lib/systemd/system/systemd-modules-load.service; static; vendor preset: enabled)
+   Active: active (exited) since Thu 2019-02-14 10:11:59 UTC; 7 years 10 months ago
+     Docs: man:systemd-modules-load.service(8)
+           man:modules-load.d(5)
+ Main PID: 109 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 718)
+   CGroup: /system.slice/systemd-modules-load.service
+
+Warning: Journal has been rotated since unit was started. Log output is incomplete or unavailable.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-poweroff.service - Power-Off
+   Loaded: loaded (/lib/systemd/system/systemd-poweroff.service; static; vendor preset: enabled)
+   Active: inactive (dead)
+     Docs: man:systemd-halt.service(8)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-quotacheck.service - File System Quota Check
+   Loaded: loaded (/lib/systemd/system/systemd-quotacheck.service; static; vendor preset: enabled)
+   Active: inactive (dead)
+     Docs: man:systemd-quotacheck.service(8)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-random-seed.service - Load/Save Random Seed
+   Loaded: loaded (/lib/systemd/system/systemd-random-seed.service; static; vendor preset: enabled)
+   Active: active (exited) since Tue 2026-12-29 15:53:42 UTC; 2min 24s ago
+     Docs: man:systemd-random-seed.service(8)
+           man:random(4)
+ Main PID: 142 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 718)
+   CGroup: /system.slice/systemd-random-seed.service
+
+Dec 29 15:53:42 CRANKSHAFT-NG systemd[1]: Starting Load/Save Random Seed...
+Dec 29 15:53:42 CRANKSHAFT-NG systemd[1]: Started Load/Save Random Seed.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-reboot.service - Reboot
+   Loaded: loaded (/lib/systemd/system/systemd-reboot.service; static; vendor preset: enabled)
+   Active: inactive (dead)
+     Docs: man:systemd-halt.service(8)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-remount-fs.service - Remount Root and Kernel File Systems
+   Loaded: loaded (/lib/systemd/system/systemd-remount-fs.service; static; vendor preset: enabled)
+   Active: active (exited) since Tue 2026-12-29 15:53:42 UTC; 2min 25s ago
+     Docs: man:systemd-remount-fs.service(8)
+           https://www.freedesktop.org/wiki/Software/systemd/APIFileSystems
+ Main PID: 139 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 718)
+   CGroup: /system.slice/systemd-remount-fs.service
+
+Dec 29 15:53:42 CRANKSHAFT-NG systemd[1]: Starting Remount Root and Kernel File Systems...
+Dec 29 15:53:42 CRANKSHAFT-NG systemd[1]: Started Remount Root and Kernel File Systems.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-sysctl.service - Apply Kernel Variables
+   Loaded: loaded (/lib/systemd/system/systemd-sysctl.service; static; vendor preset: enabled)
+   Active: active (exited) since Tue 2026-12-29 15:53:42 UTC; 2min 25s ago
+     Docs: man:systemd-sysctl.service(8)
+           man:sysctl.d(5)
+ Main PID: 121 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 718)
+   CGroup: /system.slice/systemd-sysctl.service
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-sysusers.service - Create System Users
+   Loaded: loaded (/lib/systemd/system/systemd-sysusers.service; static; vendor preset: enabled)
+   Active: active (exited) since Tue 2026-12-29 15:53:42 UTC; 2min 25s ago
+     Docs: man:sysusers.d(5)
+           man:systemd-sysusers.service(8)
+ Main PID: 143 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 718)
+   CGroup: /system.slice/systemd-sysusers.service
+
+Dec 29 15:53:42 CRANKSHAFT-NG systemd[1]: Starting Create System Users...
+Dec 29 15:53:42 CRANKSHAFT-NG systemd[1]: Started Create System Users.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-timesyncd.service - Network Time Synchronization
+   Loaded: loaded (/lib/systemd/system/systemd-timesyncd.service; disabled; vendor preset: enabled)
+  Drop-In: /usr/lib/systemd/system/systemd-timesyncd.service.d
+           └─disable-with-time-daemon.conf
+   Active: inactive (dead)
+     Docs: man:systemd-timesyncd.service(8)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-tmpfiles-setup-dev.service - Create Static Device Nodes in /dev
+   Loaded: loaded (/lib/systemd/system/systemd-tmpfiles-setup-dev.service; static; vendor preset: enabled)
+   Active: active (exited) since Tue 2026-12-29 15:53:42 UTC; 2min 25s ago
+     Docs: man:tmpfiles.d(5)
+           man:systemd-tmpfiles(8)
+ Main PID: 144 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 718)
+   CGroup: /system.slice/systemd-tmpfiles-setup-dev.service
+
+Dec 29 15:53:42 CRANKSHAFT-NG systemd[1]: Starting Create Static Device Nodes in /dev...
+Dec 29 15:53:42 CRANKSHAFT-NG systemd[1]: Started Create Static Device Nodes in /dev.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-tmpfiles-setup.service - Create Volatile Files and Directories
+   Loaded: loaded (/lib/systemd/system/systemd-tmpfiles-setup.service; static; vendor preset: enabled)
+   Active: active (exited) since Tue 2026-12-29 15:53:45 UTC; 2min 22s ago
+     Docs: man:tmpfiles.d(5)
+           man:systemd-tmpfiles(8)
+ Main PID: 315 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 718)
+   CGroup: /system.slice/systemd-tmpfiles-setup.service
+
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Starting Create Volatile Files and Directories...
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Started Create Volatile Files and Directories.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-udev-trigger.service - udev Coldplug all Devices
+   Loaded: loaded (/lib/systemd/system/systemd-udev-trigger.service; static; vendor preset: enabled)
+   Active: active (exited) since Tue 2026-12-29 15:53:42 UTC; 2min 25s ago
+     Docs: man:udev(7)
+           man:systemd-udevd.service(8)
+ Main PID: 135 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 718)
+   CGroup: /system.slice/systemd-udev-trigger.service
+
+Dec 29 15:53:42 CRANKSHAFT-NG systemd[1]: Started udev Coldplug all Devices.
+Warning: Journal has been rotated since unit was started. Log output is incomplete or unavailable.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-udevd.service - udev Kernel Device Manager
+   Loaded: loaded (/lib/systemd/system/systemd-udevd.service; static; vendor preset: enabled)
+  Drop-In: /etc/systemd/system/systemd-udevd.service.d
+           └─override.conf
+   Active: active (running) since Tue 2026-12-29 15:53:42 UTC; 2min 25s ago
+     Docs: man:systemd-udevd.service(8)
+           man:udev(7)
+ Main PID: 147 (systemd-udevd)
+   Status: "Processing with 10 children at max"
+    Tasks: 1
+   CGroup: /system.slice/systemd-udevd.service
+           └─147 /lib/systemd/systemd-udevd
+
+Dec 29 15:53:48 CRANKSHAFT-NG systemd-udevd[175]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Dec 29 15:53:48 CRANKSHAFT-NG systemd-udevd[176]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Dec 29 15:53:48 CRANKSHAFT-NG systemd-udevd[172]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Dec 29 15:53:48 CRANKSHAFT-NG systemd-udevd[173]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Dec 29 15:53:48 CRANKSHAFT-NG systemd-udevd[171]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Dec 29 15:53:48 CRANKSHAFT-NG systemd-udevd[169]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Dec 29 15:53:48 CRANKSHAFT-NG systemd-udevd[174]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Dec 29 15:53:48 CRANKSHAFT-NG systemd-udevd[178]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Dec 29 15:53:48 CRANKSHAFT-NG systemd-udevd[168]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+Dec 29 15:53:48 CRANKSHAFT-NG systemd-udevd[177]: Process '/usr/sbin/th-cmd --socket /var/run/thd.socket --passfd --udev' failed with exit code 1.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-update-utmp-runlevel.service - Update UTMP about System Runlevel Changes
+   Loaded: loaded (/lib/systemd/system/systemd-update-utmp-runlevel.service; static; vendor preset: enabled)
+   Active: inactive (dead) since Tue 2026-12-29 15:54:20 UTC; 1min 47s ago
+     Docs: man:systemd-update-utmp.service(8)
+           man:utmp(5)
+ Main PID: 1438 (code=exited, status=0/SUCCESS)
+
+Dec 29 15:54:20 CRANKSHAFT-NG systemd[1]: Starting Update UTMP about System Runlevel Changes...
+Dec 29 15:54:20 CRANKSHAFT-NG systemd[1]: systemd-update-utmp-runlevel.service: Succeeded.
+Dec 29 15:54:20 CRANKSHAFT-NG systemd[1]: Started Update UTMP about System Runlevel Changes.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-update-utmp.service - Update UTMP about System Boot/Shutdown
+   Loaded: loaded (/lib/systemd/system/systemd-update-utmp.service; static; vendor preset: enabled)
+   Active: active (exited) since Tue 2026-12-29 15:53:45 UTC; 2min 22s ago
+     Docs: man:systemd-update-utmp.service(8)
+           man:utmp(5)
+ Main PID: 332 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 718)
+   CGroup: /system.slice/systemd-update-utmp.service
+
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Starting Update UTMP about System Boot/Shutdown...
+Dec 29 15:53:45 CRANKSHAFT-NG systemd[1]: Started Update UTMP about System Boot/Shutdown.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● systemd-user-sessions.service - Permit User Sessions
+   Loaded: loaded (/lib/systemd/system/systemd-user-sessions.service; static; vendor preset: enabled)
+   Active: active (exited) since Tue 2026-12-29 15:54:17 UTC; 1min 50s ago
+     Docs: man:systemd-user-sessions.service(8)
+ Main PID: 1279 (code=exited, status=0/SUCCESS)
+    Tasks: 0 (limit: 718)
+   CGroup: /system.slice/systemd-user-sessions.service
+
+Dec 29 15:54:17 CRANKSHAFT-NG systemd[1]: Starting Permit User Sessions...
+Dec 29 15:54:17 CRANKSHAFT-NG systemd[1]: Started Permit User Sessions.
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● usbrestore.service - USB Backup Restore Service
+   Loaded: loaded (/etc/systemd/system/usbrestore.service; disabled; vendor preset: enabled)
+   Active: inactive (dead)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------
+● usbunmount.service - Cranksahft USB Unmount Service
+   Loaded: loaded (/etc/systemd/system/usbunmount.service; enabled; vendor preset: enabled)
+   Active: inactive (dead)
+----------------------------------------------------------------------------------------------------
+####################################################################################################
+----------------------------------------------------------------------------------------------------

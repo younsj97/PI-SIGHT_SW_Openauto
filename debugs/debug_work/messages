@@ -1,0 +1,486 @@
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] Booting Linux on physical CPU 0x0
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] Linux version 5.10.103-v7+ (dom@buildbot) (arm-linux-gnueabihf-gcc-8 (Ubuntu/Linaro 8.4.0-3ubuntu1) 8.4.0, GNU ld (GNU Binutils for Ubuntu) 2.34) #1529 SMP Tue Mar 8 12:21:37 GMT 2022
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] CPU: ARMv7 Processor [410fd034] revision 4 (ARMv7), cr=10c5383d
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] CPU: div instructions available: patching division code
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] CPU: PIPT / VIPT nonaliasing data cache, VIPT aliasing instruction cache
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] OF: fdt: Machine model: Raspberry Pi Zero 2 W Rev 1.0
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] random: fast init done
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] Memory policy: Data cache writealloc
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] Reserved memory: created CMA memory pool at 0x17c00000, size 64 MiB
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] OF: reserved mem: initialized node linux,cma, compatible id shared-dma-pool
+Sep 11 21:50:21 CRANKSHAFT-NG mtp-probe: checking bus 1, device 7: "/sys/devices/platform/soc/3f980000.usb/usb1/1-1/1-1.1/1-1.1.3"
+Sep 11 21:50:21 CRANKSHAFT-NG mtp-probe: bus: 1, device: 7 was not an MTP device
+Sep 11 21:50:21 CRANKSHAFT-NG mtp-probe: checking bus 1, device 7: "/sys/devices/platform/soc/3f980000.usb/usb1/1-1/1-1.1/1-1.1.3"
+Sep 11 21:50:21 CRANKSHAFT-NG mtp-probe: bus: 1, device: 7 was not an MTP device
+Sep 11 21:50:21 CRANKSHAFT-NG mtp-probe: checking bus 1, device 6: "/sys/devices/platform/soc/3f980000.usb/usb1/1-1/1-1.3"
+Sep 11 21:50:21 CRANKSHAFT-NG mtp-probe: bus: 1, device: 6 was not an MTP device
+Sep 11 21:50:21 CRANKSHAFT-NG mtp-probe: checking bus 1, device 4: "/sys/devices/platform/soc/3f980000.usb/usb1/1-1/1-1.2"
+Sep 11 21:50:21 CRANKSHAFT-NG mtp-probe: bus: 1, device: 4 was not an MTP device
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] Zone ranges:
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000]   DMA      [mem 0x0000000000000000-0x000000001bffffff]
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000]   Normal   empty
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] Movable zone start for each node
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] Early memory node ranges
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000]   node   0: [mem 0x0000000000000000-0x000000001bffffff]
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] Initmem setup node 0 [mem 0x0000000000000000-0x000000001bffffff]
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] percpu: Embedded 20 pages/cpu s50828 r8192 d22900 u81920
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 113680
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] Kernel command line: coherent_pool=1M 8250.nr_uarts=0 snd_bcm2835.enable_compat_alsa=0 snd_bcm2835.enable_hdmi=1 bcm2708_fb.fbwidth=1824 bcm2708_fb.fbheight=984 bcm2708_fb.fbswap=1 smsc95xx.macaddr=B8:27:EB:EF:48:3C vc_mem.mem_base=0x1ec00000 vc_mem.mem_size=0x20000000  console=tty3 root=/dev/mmcblk0p2 ro rootfstype=ext4 elevator=deadline fsck.repair=yes rootwait quiet logo.nologo loglevel=0 vt.global_cursor_default=0 noswap splash plymouth.ignore-serial-consoles consoleblank=0 ipv6.disable=1
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] Kernel parameter elevator= does not have any effect anymore.
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] Please use sysfs to set IO scheduler for individual devices.
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] Dentry cache hash table entries: 65536 (order: 6, 262144 bytes, linear)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] Inode-cache hash table entries: 32768 (order: 5, 131072 bytes, linear)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] mem auto-init: stack:off, heap alloc:off, heap free:off
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] Memory: 371688K/458752K available (10240K kernel code, 1312K rwdata, 2952K rodata, 1024K init, 862K bss, 21528K reserved, 65536K cma-reserved)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] ftrace: allocating 32081 entries in 95 pages
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] ftrace: allocated 94 pages with 5 groups
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] rcu: Hierarchical RCU implementation.
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] 	Rude variant of Tasks RCU enabled.
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] 	Tracing variant of Tasks RCU enabled.
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 10 jiffies.
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] NR_IRQS: 16, nr_irqs: 16, preallocated irqs: 16
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] random: get_random_bytes called from start_kernel+0x3ac/0x580 with crng_init=1
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] arch_timer: cp15 timer(s) running at 19.20MHz (phys).
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x46d987e47, max_idle_ns: 440795202767 ns
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000004] sched_clock: 56 bits at 19MHz, resolution 52ns, wraps every 4398046511078ns
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000013] Switching to timer-based delay loop, resolution 52ns
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000188] Console: colour dummy device 80x30
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000234] printk: console [tty3] enabled
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000269] Calibrating delay loop (skipped), value calculated using timer frequency.. 38.40 BogoMIPS (lpj=192000)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000287] pid_max: default: 32768 minimum: 301
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000413] LSM: Security Framework initializing
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000567] Mount-cache hash table entries: 1024 (order: 0, 4096 bytes, linear)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.000579] Mountpoint-cache hash table entries: 1024 (order: 0, 4096 bytes, linear)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.001502] cgroup: Disabling memory control group subsystem
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.001676] CPU: Testing write buffer coherency: ok
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.002012] CPU0: thread -1, cpu 0, socket 0, mpidr 80000000
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.002781] Setting up static identity map for 0x100000 - 0x10003c
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.002895] rcu: Hierarchical SRCU implementation.
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.003474] smp: Bringing up secondary CPUs ...
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.004222] CPU1: thread -1, cpu 1, socket 0, mpidr 80000001
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.005044] CPU2: thread -1, cpu 2, socket 0, mpidr 80000002
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.005794] CPU3: thread -1, cpu 3, socket 0, mpidr 80000003
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.005889] smp: Brought up 1 node, 4 CPUs
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.005904] SMP: Total of 4 processors activated (153.60 BogoMIPS).
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.005911] CPU: All CPU(s) started in HYP mode.
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.005918] CPU: Virtualization extensions available.
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.006512] devtmpfs: initialized
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.017600] VFP support v0.3: implementor 41 architecture 3 part 40 variant 3 rev 4
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.017761] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.017780] futex hash table entries: 1024 (order: 4, 65536 bytes, linear)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.019645] pinctrl core: initialized pinctrl subsystem
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.020507] NET: Registered protocol family 16
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.023452] DMA: preallocated 1024 KiB pool for atomic coherent allocations
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.026919] audit: initializing netlink subsys (disabled)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.027489] thermal_sys: Registered thermal governor 'step_wise'
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.028242] audit: type=2000 audit(0.020:1): state=initialized audit_enabled=0 res=1
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.028352] hw-breakpoint: found 5 (+1 reserved) breakpoint and 4 watchpoint registers.
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.028361] hw-breakpoint: maximum watchpoint size is 8 bytes.
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.028554] Serial: AMBA PL011 UART driver
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.039691] bcm2835-mbox 3f00b880.mailbox: mailbox enabled
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.060085] raspberrypi-firmware soc:firmware: Attached to firmware from 2021-12-01T15:07:06, variant start
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.070086] raspberrypi-firmware soc:firmware: Firmware hash is 71bd3109023a0c8575585ba87cbb374d2eeb038f
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.100833] Kprobes globally optimized
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.103927] bcm2835-dma 3f007000.dma: DMA legacy API manager, dmachans=0x1
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.105289] SCSI subsystem initialized
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.105445] usbcore: registered new interface driver usbfs
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.105484] usbcore: registered new interface driver hub
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.105537] usbcore: registered new device driver usb
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    0.106990] clocksource: Switched to clocksource arch_sys_counter
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.138131] VFS: Disk quotas dquot_6.6.0
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.138198] VFS: Dquot-cache hash table entries: 1024 (order 0, 4096 bytes)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.138319] FS-Cache: Loaded
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.138501] CacheFiles: Loaded
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.145059] NET: Registered protocol family 2
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.145200] IP idents hash table entries: 8192 (order: 4, 65536 bytes, linear)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.146275] tcp_listen_portaddr_hash hash table entries: 512 (order: 0, 6144 bytes, linear)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.146313] TCP established hash table entries: 4096 (order: 2, 16384 bytes, linear)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.146355] TCP bind hash table entries: 4096 (order: 3, 32768 bytes, linear)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.146418] TCP: Hash tables configured (established 4096 bind 4096)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.146522] UDP hash table entries: 256 (order: 1, 8192 bytes, linear)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.146547] UDP-Lite hash table entries: 256 (order: 1, 8192 bytes, linear)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.146706] NET: Registered protocol family 1
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.147271] RPC: Registered named UNIX socket transport module.
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.147279] RPC: Registered udp transport module.
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.147286] RPC: Registered tcp transport module.
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.147294] RPC: Registered tcp NFSv4.1 backchannel transport module.
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.148580] hw perfevents: enabled with armv7_cortex_a7 PMU driver, 7 counters available
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.150895] Initialise system trusted keyrings
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.151075] workingset: timestamp_bits=14 max_order=17 bucket_order=3
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.156833] zbud: loaded
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.158198] FS-Cache: Netfs 'nfs' registered for caching
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.158764] NFS: Registering the id_resolver key type
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.158790] Key type id_resolver registered
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.158798] Key type id_legacy registered
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.158905] nfs4filelayout_init: NFSv4 File Layout Driver Registering...
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.158915] nfs4flexfilelayout_init: NFSv4 Flexfile Layout Driver Registering...
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.159650] Key type asymmetric registered
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.159660] Asymmetric key parser 'x509' registered
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.159694] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 249)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.159703] io scheduler mq-deadline registered
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.159711] io scheduler kyber registered
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.161324] bcm2708_fb soc:fb: FB found 1 display(s)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.187751] Console: switching to colour frame buffer device 228x61
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.205925] bcm2708_fb soc:fb: Registered framebuffer for display 0, size 1824x984
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.209521] bcm2835-rng 3f104000.rng: hwrng registered
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.209790] vc-mem: phys_addr:0x00000000 mem_base=0x1ec00000 mem_size:0x20000000(512 MiB)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.210342] gpiomem-bcm2835 3f200000.gpiomem: Initialised: Registers at 0x3f200000
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.217871] brd: module loaded
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.225840] loop: module loaded
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.226952] Loading iSCSI transport class v2.0-870.
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.228310] usbcore: registered new interface driver lan78xx
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.228360] usbcore: registered new interface driver smsc95xx
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.228376] dwc_otg: version 3.00a 10-AUG-2012 (platform bus)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.956372] Core Release: 2.80a
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.956383] Setting default values for core params
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    1.956406] Finished setting default values for core params
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.156665] Using Buffer DMA mode
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.156673] Periodic Transfer Interrupt Enhancement - disabled
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.156680] Multiprocessor Interrupt Enhancement - disabled
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.156689] OTG VER PARAM: 0, OTG VER FLAG: 0
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.156733] Dedicated Tx FIFOs mode
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.157210] 
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.157226] WARN::dwc_otg_hcd_init:1074: FIQ DMA bounce buffers: virt = 97d14000 dma = 0xd7d14000 len=9024
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.157249] FIQ FSM acceleration enabled for :
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.157249] Non-periodic Split Transactions
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.157249] Periodic Split Transactions
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.157249] High-Speed Isochronous Endpoints
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.157249] Interrupt/Control Split Transaction hack enabled
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.157296] 
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.157302] WARN::hcd_init_fiq:457: FIQ on core 1
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.157307] 
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.157313] WARN::hcd_init_fiq:458: FIQ ASM at 807cb8b8 length 36
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.157319] 
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.157324] WARN::hcd_init_fiq:497: MPHI regs_base at 9c810000
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.157341] dwc_otg 3f980000.usb: DWC OTG Controller
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.157368] dwc_otg 3f980000.usb: new USB bus registered, assigned bus number 1
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.157400] dwc_otg 3f980000.usb: irq 89, io mem 0x00000000
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.157442] Init: Port Power? op_state=1
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.157450] Init: Power Port (0)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.157685] usb usb1: New USB device found, idVendor=1d6b, idProduct=0002, bcdDevice= 5.10
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.157696] usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.157705] usb usb1: Product: DWC OTG Controller
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.157714] usb usb1: Manufacturer: Linux 5.10.103-v7+ dwc_otg_hcd
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.157723] usb usb1: SerialNumber: 3f980000.usb
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.158234] hub 1-0:1.0: USB hub found
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.158276] hub 1-0:1.0: 1 port detected
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.159320] usbcore: registered new interface driver usb-storage
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.159561] mousedev: PS/2 mouse device common for all mice
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.160371] bcm2835-wdt bcm2835-wdt: Broadcom BCM2835 watchdog timer
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.161790] sdhci: Secure Digital Host Controller Interface driver
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.161798] sdhci: Copyright(c) Pierre Ossman
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.162200] mmc-bcm2835 3f300000.mmcnr: could not get clk, deferring probe
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.162621] sdhost-bcm2835 3f202000.mmc: could not get clk, deferring probe
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.162754] sdhci-pltfm: SDHCI platform and OF driver helper
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.163214] ledtrig-cpu: registered to indicate activity on CPUs
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.163413] hid: raw HID events driver (C) Jiri Kosina
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.163515] usbcore: registered new interface driver usbhid
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.163522] usbhid: USB HID core driver
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.166883] Initializing XFRM netlink socket
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.166914] NET: Registered protocol family 17
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.167093] Key type dns_resolver registered
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.167709] Registering SWP/SWPB emulation handler
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.167857] registered taskstats version 1
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.167881] Loading compiled-in X.509 certificates
+Sep 11 21:50:21 CRANKSHAFT-NG rsyslogd: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.1901.0]
+Sep 11 21:50:21 CRANKSHAFT-NG rsyslogd:  [origin software="rsyslogd" swVersion="8.1901.0" x-pid="349" x-info="https://www.rsyslog.com"] start
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.168460] Key type ._fscrypt registered
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.168470] Key type .fscrypt registered
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.168477] Key type fscrypt-provisioning registered
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.176037] uart-pl011 3f201000.serial: cts_event_workaround enabled
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.176117] 3f201000.serial: ttyAMA0 at MMIO 0x3f201000 (irq = 114, base_baud = 0) is a PL011 rev2
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.177750] bcm2835-power bcm2835-power: Broadcom BCM2835 power domains driver
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.178842] mmc-bcm2835 3f300000.mmcnr: mmc_debug:0 mmc_debug2:0
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.178852] mmc-bcm2835 3f300000.mmcnr: DMA channel allocated
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.205140] sdhost: log_buf @ (ptrval) (d7d13000)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.241166] mmc1: queuing unknown CIS tuple 0x80 (2 bytes)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.242740] mmc1: queuing unknown CIS tuple 0x80 (3 bytes)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.244312] mmc1: queuing unknown CIS tuple 0x80 (3 bytes)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.247137] mmc1: queuing unknown CIS tuple 0x80 (7 bytes)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.248710] mmc1: queuing unknown CIS tuple 0x80 (3 bytes)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.252818] mmc0: sdhost-bcm2835 loaded - DMA enabled (>1)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.254713] of_cfs_init
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.254918] of_cfs_init: OK
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.273707] Waiting for root device /dev/mmcblk0p2...
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.287097] Indeed it is in host mode hprt0 = 00021501
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.398496] mmc0: host does not support reading read-only switch, assuming write-enable
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.402342] mmc0: new high speed SDHC card at address aaaa
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.403044] mmcblk0: mmc0:aaaa SC32G 29.7 GiB
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.405781]  mmcblk0: p1 p2
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.424323] mmc1: new high speed SDIO card at address 0001
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.427821] EXT4-fs (mmcblk0p2): INFO: recovery required on readonly filesystem
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.427832] EXT4-fs (mmcblk0p2): write access will be enabled during recovery
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.429706] EXT4-fs (mmcblk0p2): recovery complete
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.497023] usb 1-1: new high-speed USB device number 2 using dwc_otg
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.498539] Indeed it is in host mode hprt0 = 00001101
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.503702] EXT4-fs (mmcblk0p2): mounted filesystem with ordered data mode. Opts: (null)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.503776] VFS: Mounted root (ext4 filesystem) readonly on device 179:2.
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.505652] devtmpfs: mounted
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.559841] Freeing unused kernel memory: 1024K
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.560177] Run /sbin/init as init process
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.746307] usb 1-1: New USB device found, idVendor=0bda, idProduct=5411, bcdDevice= 2.03
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.746324] usb 1-1: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.746333] usb 1-1: Product: USB2.1 Hub
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.746342] usb 1-1: Manufacturer: Generic
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.747347] hub 1-1:1.0: USB hub found
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    2.748512] hub 1-1:1.0: 5 ports detected
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.067029] usb 1-1.1: new high-speed USB device number 3 using dwc_otg
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.192854] IPv6: Loaded, but administratively disabled, reboot required to enable
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.197326] usb 1-1.1: New USB device found, idVendor=0409, idProduct=0059, bcdDevice= 1.00
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.197341] usb 1-1.1: New USB device strings: Mfr=0, Product=0, SerialNumber=0
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.197826] hub 1-1.1:1.0: USB hub found
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.197906] hub 1-1.1:1.0: 4 ports detected
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.297033] usb 1-1.2: new full-speed USB device number 4 using dwc_otg
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.439355] usb 1-1.2: New USB device found, idVendor=046d, idProduct=c548, bcdDevice= 5.03
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.439389] usb 1-1.2: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.439400] usb 1-1.2: Product: USB Receiver
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.439408] usb 1-1.2: Manufacturer: Logitech
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.446165] input: Logitech USB Receiver as /devices/platform/soc/3f980000.usb/usb1/1-1/1-1.2/1-1.2:1.0/0003:046D:C548.0001/input/input0
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.507798] hid-generic 0003:046D:C548.0001: input,hidraw0: USB HID v1.11 Keyboard [Logitech USB Receiver] on usb-3f980000.usb-1.2/input0
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.512981] input: Logitech USB Receiver Mouse as /devices/platform/soc/3f980000.usb/usb1/1-1/1-1.2/1-1.2:1.1/0003:046D:C548.0002/input/input1
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.513421] input: Logitech USB Receiver Consumer Control as /devices/platform/soc/3f980000.usb/usb1/1-1/1-1.2/1-1.2:1.1/0003:046D:C548.0002/input/input2
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.527106] usb 1-1.1.2: new full-speed USB device number 5 using dwc_otg
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.577437] input: Logitech USB Receiver System Control as /devices/platform/soc/3f980000.usb/usb1/1-1/1-1.2/1-1.2:1.1/0003:046D:C548.0002/input/input3
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.577711] input: Logitech USB Receiver as /devices/platform/soc/3f980000.usb/usb1/1-1/1-1.2/1-1.2:1.1/0003:046D:C548.0002/input/input4
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.578094] hid-generic 0003:046D:C548.0002: input,hiddev96,hidraw1: USB HID v1.11 Mouse [Logitech USB Receiver] on usb-3f980000.usb-1.2/input1
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.582904] hid-generic 0003:046D:C548.0003: hiddev97,hidraw2: USB HID v1.11 Device [Logitech USB Receiver] on usb-3f980000.usb-1.2/input2
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.593140] input: Logitech USB Receiver as /devices/platform/soc/3f980000.usb/usb1/1-1/1-1.2/1-1.2:1.3/0003:046D:C548.0004/input/input5
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.593559] hid-generic 0003:046D:C548.0004: input,hidraw3: USB HID v1.11 Device [Logitech USB Receiver] on usb-3f980000.usb-1.2/input3
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.663913] usb 1-1.1.2: New USB device found, idVendor=0c45, idProduct=6516, bcdDevice= 1.03
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.663930] usb 1-1.1.2: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.663939] usb 1-1.1.2: Product: USB DEVICE
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.663948] usb 1-1.1.2: Manufacturer: SONiX
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.668196] input: SONiX USB DEVICE as /devices/platform/soc/3f980000.usb/usb1/1-1/1-1.1/1-1.1.2/1-1.1.2:1.0/0003:0C45:6516.0005/input/input6
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.737798] hid-generic 0003:0C45:6516.0005: input,hidraw4: USB HID v1.11 Keyboard [SONiX USB DEVICE] on usb-3f980000.usb-1.1.2/input0
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.745135] input: SONiX USB DEVICE Keyboard as /devices/platform/soc/3f980000.usb/usb1/1-1/1-1.1/1-1.1.2/1-1.1.2:1.1/0003:0C45:6516.0006/input/input7
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.757070] usb 1-1.3: new full-speed USB device number 6 using dwc_otg
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.807472] input: SONiX USB DEVICE Wireless Radio Control as /devices/platform/soc/3f980000.usb/usb1/1-1/1-1.1/1-1.1.2/1-1.1.2:1.1/0003:0C45:6516.0006/input/input8
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.807796] input: SONiX USB DEVICE Consumer Control as /devices/platform/soc/3f980000.usb/usb1/1-1/1-1.1/1-1.1.2/1-1.1.2:1.1/0003:0C45:6516.0006/input/input9
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.808039] input: SONiX USB DEVICE as /devices/platform/soc/3f980000.usb/usb1/1-1/1-1.1/1-1.1.2/1-1.1.2:1.1/0003:0C45:6516.0006/input/input10
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.808391] hid-generic 0003:0C45:6516.0006: input,hiddev98,hidraw5: USB HID v1.11 Keyboard [SONiX USB DEVICE] on usb-3f980000.usb-1.1.2/input1
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.890550] usb 1-1.3: New USB device found, idVendor=043e, idProduct=9a39, bcdDevice= 4.17
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.890568] usb 1-1.3: New USB device strings: Mfr=1, Product=3, SerialNumber=4
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.890578] usb 1-1.3: Product: LG Monitor Controls
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.890588] usb 1-1.3: Manufacturer: LG Electronics Inc.
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.890597] usb 1-1.3: SerialNumber: 501NTXR6J898
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.894070] hid-generic 0003:043E:9A39.0007: hiddev99,hidraw6: USB HID v1.11 Device [LG Electronics Inc. LG Monitor Controls] on usb-3f980000.usb-1.3/input0
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    3.987078] usb 1-1.1.3: new full-speed USB device number 7 using dwc_otg
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    4.032023] random: systemd: uninitialized urandom read (16 bytes read)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    4.049717] random: systemd: uninitialized urandom read (16 bytes read)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    4.051335] random: systemd: uninitialized urandom read (16 bytes read)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    4.130836] usb 1-1.1.3: New USB device found, idVendor=248a, idProduct=8b73, bcdDevice= 2.15
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    4.130863] usb 1-1.1.3: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    4.130887] usb 1-1.1.3: Product: Baseus Editor Lite
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    4.141131] input: Baseus Editor Lite Mouse as /devices/platform/soc/3f980000.usb/usb1/1-1/1-1.1/1-1.1.3/1-1.1.3:1.0/0003:248A:8B73.0008/input/input11
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    4.141638] input: Baseus Editor Lite Consumer Control as /devices/platform/soc/3f980000.usb/usb1/1-1/1-1.1/1-1.1.3/1-1.1.3:1.0/0003:248A:8B73.0008/input/input12
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    4.162119] i2c /dev entries driver
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    4.207480] input: Baseus Editor Lite System Control as /devices/platform/soc/3f980000.usb/usb1/1-1/1-1.1/1-1.1.3/1-1.1.3:1.0/0003:248A:8B73.0008/input/input13
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    4.208089] hid-generic 0003:248A:8B73.0008: input,hiddev100,hidraw7: USB HID v1.11 Mouse [Baseus Editor Lite] on usb-3f980000.usb-1.1.3/input0
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    4.214793] input: Baseus Editor Lite as /devices/platform/soc/3f980000.usb/usb1/1-1/1-1.1/1-1.1.3/1-1.1.3:1.1/0003:248A:8B73.0009/input/input15
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    4.278401] hid-generic 0003:248A:8B73.0009: input,hidraw8: USB HID v1.11 Keyboard [Baseus Editor Lite] on usb-3f980000.usb-1.1.3/input1
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    4.484112] EXT4-fs (mmcblk0p2): re-mounted. Opts: (null)
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.809770] vc_sm_cma: module is from the staging directory, the quality is unknown, you have been warned.
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.812594] bcm2835_vc_sm_cma_probe: Videocore shared memory driver
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.812624] [vc_sm_connected_init]: start
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.816835] [vc_sm_connected_init]: installed successfully
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.822493] mc: Linux media interface: v0.10
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.864028] videodev: Linux video capture interface: v2.00
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.865171] snd_bcm2835: module is from the staging directory, the quality is unknown, you have been warned.
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.867971] bcm2835_audio bcm2835_audio: there is not valid maps for state default
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.875545] bcm2835_audio bcm2835_audio: card created with 8 channels
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.887998] bcm2835_mmal_vchiq: module is from the staging directory, the quality is unknown, you have been warned.
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.888002] bcm2835_mmal_vchiq: module is from the staging directory, the quality is unknown, you have been warned.
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.888006] bcm2835_mmal_vchiq: module is from the staging directory, the quality is unknown, you have been warned.
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.905033] bcm2835_v4l2: module is from the staging directory, the quality is unknown, you have been warned.
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.909206] bcm2835_isp: module is from the staging directory, the quality is unknown, you have been warned.
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.922718] bcm2835-isp bcm2835-isp: Device node output[0] registered as /dev/video13
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.923316] bcm2835-isp bcm2835-isp: Device node capture[0] registered as /dev/video14
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.923706] bcm2835-isp bcm2835-isp: Device node capture[1] registered as /dev/video15
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.924267] bcm2835-isp bcm2835-isp: Device node stats[2] registered as /dev/video16
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.924318] bcm2835-isp bcm2835-isp: Register output node 0 with media controller
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.924346] bcm2835-isp bcm2835-isp: Register capture node 1 with media controller
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.924370] bcm2835-isp bcm2835-isp: Register capture node 2 with media controller
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.924396] bcm2835-isp bcm2835-isp: Register capture node 3 with media controller
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.924649] bcm2835-isp bcm2835-isp: Loaded V4L2 bcm2835-isp
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.938725] bcm2835_codec: module is from the staging directory, the quality is unknown, you have been warned.
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.946585] bcm2835-codec bcm2835-codec: Device registered as /dev/video10
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.946637] bcm2835-codec bcm2835-codec: Loaded V4L2 decode
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.949064] bcm2835-codec bcm2835-codec: Device registered as /dev/video11
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.949101] bcm2835-codec bcm2835-codec: Loaded V4L2 encode
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.951979] bcm2835-codec bcm2835-codec: Device registered as /dev/video12
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.952040] bcm2835-codec bcm2835-codec: Loaded V4L2 isp
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.954150] bcm2835-codec bcm2835-codec: Device registered as /dev/video18
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    5.954186] bcm2835-codec bcm2835-codec: Loaded V4L2 image_fx
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    6.197835] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    6.326407] cfg80211: Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    6.389828] input: Logitech USB Receiver as /devices/platform/soc/3f980000.usb/usb1/1-1/1-1.2/1-1.2:1.3/0003:046D:C548.0004/input/input16
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    6.390344] hid-multitouch 0003:046D:C548.0004: input,hidraw3: USB HID v1.11 Device [Logitech USB Receiver] on usb-3f980000.usb-1.2/input3
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    6.406257] usbcore: registered new interface driver brcmfmac
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    6.426114] random: crng init done
+Sep 11 21:50:21 CRANKSHAFT-NG kernel: [    6.426148] random: 7 urandom warning(s) missed due to ratelimiting
+Sep 11 21:50:21 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:21 CRANKSHAFT-NG root: SERV-LOGGER: Caller: /opt/crankshaft/usb_action.sh
+Sep 11 21:50:21 CRANKSHAFT-NG root: SERV-LOGGER: Device detected - /dev/bus/usb/001/003 - 0059
+Sep 11 21:50:21 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:21 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:21 CRANKSHAFT-NG root: SERV-LOGGER: Caller: /opt/crankshaft/service_usbrestore.sh
+Sep 11 21:50:21 CRANKSHAFT-NG root: SERV-LOGGER: Show Screen
+Sep 11 21:50:21 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:21 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:21 CRANKSHAFT-NG root: SERV-LOGGER: Caller: /opt/crankshaft/service_usbrestore.sh
+Sep 11 21:50:21 CRANKSHAFT-NG root: SERV-LOGGER: Show Cursor
+Sep 11 21:50:21 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:21 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:21 CRANKSHAFT-NG root: SERV-LOGGER: Caller: /opt/crankshaft/service_usbrestore.sh
+Sep 11 21:50:21 CRANKSHAFT-NG root: SERV-LOGGER: Checking for cs backups to restore...
+Sep 11 21:50:21 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:21 CRANKSHAFT-NG root: CSMT-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:21 CRANKSHAFT-NG root: CSMT-LOGGER: Alsa state restored
+Sep 11 21:50:21 CRANKSHAFT-NG root: CSMT-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:21 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:21 CRANKSHAFT-NG root: SERV-LOGGER: Caller: /usr/local/bin/crankshaft
+Sep 11 21:50:21 CRANKSHAFT-NG root: SERV-LOGGER: Alsa state restored
+Sep 11 21:50:21 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:22 CRANKSHAFT-NG mtp-probe: checking bus 1, device 5: "/sys/devices/platform/soc/3f980000.usb/usb1/1-1/1-1.1/1-1.1.2"
+Sep 11 21:50:22 CRANKSHAFT-NG mtp-probe: bus: 1, device: 5 was not an MTP device
+Sep 11 21:50:22 CRANKSHAFT-NG mtp-probe: checking bus 1, device 7: "/sys/devices/platform/soc/3f980000.usb/usb1/1-1/1-1.1/1-1.1.3"
+Sep 11 21:50:22 CRANKSHAFT-NG mtp-probe: bus: 1, device: 7 was not an MTP device
+Sep 11 21:50:22 CRANKSHAFT-NG root: CSMT-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:22 CRANKSHAFT-NG root: CSMT-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:22 CRANKSHAFT-NG root: CSMT-LOGGER: Reqeust: unlock system
+Sep 11 21:50:22 CRANKSHAFT-NG root: CSMT-LOGGER: No device brightness file present
+Sep 11 21:50:22 CRANKSHAFT-NG root: CSMT-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:22 CRANKSHAFT-NG root: message repeated 2 times: [ CSMT-LOGGER: --------------------------------------------------------------------]
+Sep 11 21:50:22 CRANKSHAFT-NG root: CSMT-LOGGER: Before: read-write
+Sep 11 21:50:22 CRANKSHAFT-NG root: CSMT-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:22 CRANKSHAFT-NG kernel: [    8.648929] EXT4-fs (mmcblk0p2): re-mounted. Opts: (null)
+Sep 11 21:50:22 CRANKSHAFT-NG root: CSMT-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:22 CRANKSHAFT-NG root: CSMT-LOGGER: After : read-write
+Sep 11 21:50:22 CRANKSHAFT-NG root: CSMT-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:22 CRANKSHAFT-NG root: CSMT-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:22 CRANKSHAFT-NG root: CSMT-LOGGER: Reqeust: lock system
+Sep 11 21:50:22 CRANKSHAFT-NG root: CSMT-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:22 CRANKSHAFT-NG root: CSMT-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:22 CRANKSHAFT-NG root: CSMT-LOGGER: Before: read-write
+Sep 11 21:50:22 CRANKSHAFT-NG root: CSMT-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:22 CRANKSHAFT-NG kernel: [    9.232259] EXT4-fs (mmcblk0p2): re-mounted. Opts: (null)
+Sep 11 21:50:23 CRANKSHAFT-NG root: CSMT-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:23 CRANKSHAFT-NG root: CSMT-LOGGER: After : read-only
+Sep 11 21:50:23 CRANKSHAFT-NG root: CSMT-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:23 CRANKSHAFT-NG kernel: [    9.521286] input: retrogame as /devices/virtual/input/input17
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:23 CRANKSHAFT-NG pulseaudio[697]: Running in system mode, but --disallow-module-loading not set.
+Sep 11 21:50:23 CRANKSHAFT-NG pulseaudio[697]: Running in system mode, forcibly disabling exit idle time.
+Sep 11 21:50:23 CRANKSHAFT-NG pulseaudio[697]: OK, so you are running PA in system mode. Please make sure that you actually do want to do that.
+Sep 11 21:50:23 CRANKSHAFT-NG pulseaudio[697]: Please read http://www.freedesktop.org/wiki/Software/PulseAudio/Documentation/User/WhatIsWrongWithSystemWide/ for an explanation why system mode is usually a bad idea.
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: Caller: /opt/crankshaft/service_wifisetup.sh
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: Copy wifi client config and ensure country code is set
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: Caller: /opt/crankshaft/service_devmode.sh
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: Enable Dev Mode OpenAuto
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:23 CRANKSHAFT-NG kernel: [    9.784040] EXT4-fs (mmcblk0p2): re-mounted. Opts: (null)
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: Caller: /opt/crankshaft/service_hotspot.sh
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: Exec hotspot script possible - action triggered: start
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: Caller: /opt/crankshaft/service_hotspot.sh
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: Hotspot start triggered
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:23 CRANKSHAFT-NG root: message repeated 2 times: [ SERV-LOGGER: --------------------------------------------------------------------]
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: Caller: /opt/crankshaft/service_devmode.sh
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: Caller: /opt/crankshaft/service_hotspot.sh
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: Show Screen
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: Kill running wpa clients
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:23 CRANKSHAFT-NG root: message repeated 2 times: [ SERV-LOGGER: --------------------------------------------------------------------]
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: Caller: /opt/crankshaft/service_devmode.sh
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: Stop watchdog.service
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:23 CRANKSHAFT-NG kernel: [   10.076325] 8021q: 802.1Q VLAN Support v1.8
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: Caller: /opt/crankshaft/service_devmode.sh
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: Show Cursor
+Sep 11 21:50:23 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: Caller: /opt/crankshaft/service_hotspot.sh
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: Switch off wlan0
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: Caller: /opt/crankshaft/service_timerstart.sh
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: Skip starting  timers
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: Caller: /opt/crankshaft/service_hotspot.sh
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: Configure ip for wlan0
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: Caller: /opt/crankshaft/service_i2ccheck.sh
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: I2C bus enabled.
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: Caller: /opt/crankshaft/service_hotspot.sh
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: Switch on wlan0
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: Caller: /opt/crankshaft/service_hotspot.sh
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: Delete iptables
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: Caller: /opt/crankshaft/service_crankshaft.sh
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: Set user permissions /tmp/xxx
+Sep 11 21:50:24 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:24 CRANKSHAFT-NG pi: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:24 CRANKSHAFT-NG pi: SERV-LOGGER: Caller: /opt/crankshaft/service_user_startup.sh
+Sep 11 21:50:24 CRANKSHAFT-NG pi: SERV-LOGGER: User bash script starting...
+Sep 11 21:50:24 CRANKSHAFT-NG pi: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:25 CRANKSHAFT-NG pi: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:25 CRANKSHAFT-NG pi: SERV-LOGGER: Caller: /opt/crankshaft/service_user_startup.sh
+Sep 11 21:50:25 CRANKSHAFT-NG pi: SERV-LOGGER: User python script starting...
+Sep 11 21:50:25 CRANKSHAFT-NG pi: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:25 CRANKSHAFT-NG kernel: [   11.368002] Bluetooth: Core ver 2.22
+Sep 11 21:50:25 CRANKSHAFT-NG kernel: [   11.368136] NET: Registered protocol family 31
+Sep 11 21:50:25 CRANKSHAFT-NG kernel: [   11.368149] Bluetooth: HCI device and connection manager initialized
+Sep 11 21:50:25 CRANKSHAFT-NG kernel: [   11.368182] Bluetooth: HCI socket layer initialized
+Sep 11 21:50:25 CRANKSHAFT-NG kernel: [   11.368196] Bluetooth: L2CAP socket layer initialized
+Sep 11 21:50:25 CRANKSHAFT-NG kernel: [   11.368224] Bluetooth: SCO socket layer initialized
+Sep 11 21:50:25 CRANKSHAFT-NG kernel: [   11.423805] Bluetooth: RFCOMM TTY layer initialized
+Sep 11 21:50:25 CRANKSHAFT-NG kernel: [   11.423848] Bluetooth: RFCOMM socket layer initialized
+Sep 11 21:50:25 CRANKSHAFT-NG kernel: [   11.423902] Bluetooth: RFCOMM ver 1.11
+Sep 11 21:50:25 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:25 CRANKSHAFT-NG root: SERV-LOGGER: Caller: /opt/crankshaft/service_hotspot.sh
+Sep 11 21:50:25 CRANKSHAFT-NG root: SERV-LOGGER: Setup iptables
+Sep 11 21:50:25 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:25 CRANKSHAFT-NG pi: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:25 CRANKSHAFT-NG pi: SERV-LOGGER: Caller: /opt/crankshaft/service_openauto.sh
+Sep 11 21:50:25 CRANKSHAFT-NG pi: SERV-LOGGER: Restoring settings
+Sep 11 21:50:25 CRANKSHAFT-NG pi: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:25 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:25 CRANKSHAFT-NG root: SERV-LOGGER: Caller: /opt/crankshaft/service_hotspot.sh
+Sep 11 21:50:25 CRANKSHAFT-NG root: SERV-LOGGER: Allow forwarding
+Sep 11 21:50:25 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:29 CRANKSHAFT-NG pi: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:29 CRANKSHAFT-NG pi: SERV-LOGGER: Caller: /opt/crankshaft/service_openauto.sh
+Sep 11 21:50:29 CRANKSHAFT-NG pi: SERV-LOGGER: Starting OpenAuto in X11 Mode
+Sep 11 21:50:29 CRANKSHAFT-NG pi: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:47 CRANKSHAFT-NG pi: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:47 CRANKSHAFT-NG pi: SERV-LOGGER: Caller: /opt/crankshaft/service_daynight.sh
+Sep 11 21:50:47 CRANKSHAFT-NG pi: SERV-LOGGER: Restore brightness night by app
+Sep 11 21:50:47 CRANKSHAFT-NG pi: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:47 CRANKSHAFT-NG pi: CSMT-LOGGER: --------------------------------------------------------------------
+Sep 11 21:50:47 CRANKSHAFT-NG pi: CSMT-LOGGER: No device brightness file present
+Sep 11 21:50:47 CRANKSHAFT-NG pi: CSMT-LOGGER: --------------------------------------------------------------------
+Sep 11 21:51:14 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:51:14 CRANKSHAFT-NG root: SERV-LOGGER: Caller: /opt/crankshaft/service_hostapdchange.sh
+Sep 11 21:51:14 CRANKSHAFT-NG root: SERV-LOGGER: Someone has connected: mac id aa:9c:b7:2f:c8:42 on wlan0
+Sep 11 21:51:14 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:51:19 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:51:19 CRANKSHAFT-NG root: SERV-LOGGER: Caller: /opt/crankshaft/service_hostapdchange.sh
+Sep 11 21:51:19 CRANKSHAFT-NG root: SERV-LOGGER: IP added to recent list: 192.168.254.14
+Sep 11 21:51:19 CRANKSHAFT-NG root: SERV-LOGGER: --------------------------------------------------------------------
+Sep 11 21:51:49 CRANKSHAFT-NG pi: CSMT-LOGGER: --------------------------------------------------------------------
+Sep 11 21:51:49 CRANKSHAFT-NG pi: CSMT-LOGGER: Creating logs - Please wait...
+Sep 11 21:51:49 CRANKSHAFT-NG pi: CSMT-LOGGER: --------------------------------------------------------------------
