@@ -1,2 +1,0 @@
-[simple-card_codec_link snd-soc-dummy-dai-0] | alsa_output.platform-asoc-simple-card.0.stereo-fallback
-[bcm2835 HDMI 1] | alsa_output.platform-bcm2835_audio.digital-stereo
