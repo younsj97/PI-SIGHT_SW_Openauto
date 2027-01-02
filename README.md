@@ -29,4 +29,4 @@
 ## 커스터마이징
 
  - 시스템 구성 및 세부 정보는 [Crankshaft Wiki](https://github.com/opencardev/crankshaft/wiki/Getting-started-with-Crankshaft)를 확인하세요.
- - 기본 Crakshaft Openauto 시스템으로부터 PI-SIGHT Openauto 커스터마이징을 적용하고 싶은 경우, [설정 방법]([https://vudev.notion.site/Openauto-1872b35c59624c85a099c0787b978a32?pvs=4](https://vudev.notion.site/Openauto-250111-4456ea6262ea80368b0fc7d0a2b41c33?source=copy_link))을 참고하세요.
+ - 기본 Crakshaft Openauto 시스템으로부터 PI-SIGHT Openauto 커스터마이징을 적용하고 싶은 경우, [설정 방법](https://vudev.notion.site/Openauto-250111-4456ea6262ea80368b0fc7d0a2b41c33?source=copy_link)을 참고하세요.
