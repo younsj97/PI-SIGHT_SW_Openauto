@@ -22,7 +22,6 @@
 
 ## 주의사항
 
- - _현재 Openauto는 안드로이드 오토 12.7 미만의 버전에서만 정상 작동합니다. 문제가 해결되기 전까지는 스마트폰의 플레이스토어에서 안드로이드 오토 업데이트를 삭제하고 앱 자동 업데이트를 비활성한 뒤, [12.6 버전의 apk 파일](https://www.apkmirror.com/apk/google-inc/android-auto/android-auto-12-6-6432-release/android-auto-12-6-643254-release-android-apk-download/)을 다운로드하고 설치해 사용하세요._
  - _Openauto-16GB-yymmdd.img 펌웨어는 16GB microSD 메모리에 설치할 수 있습니다._
  - _32GB 이상의 메모리 카드를 사용해 후방카메라 영상의 저장 기간을 늘리고 싶은 경우, 우선 16GB 펌웨어를 설치한 뒤, [GParted를 통해 boot 파티션 크기를 늘리세요.](https://learn.adafruit.com/resizing-raspberry-pi-boot-partition/edit-partitions)_
 
@@ -30,4 +29,4 @@
 ## 커스터마이징
 
  - 시스템 구성 및 세부 정보는 [Crankshaft Wiki](https://github.com/opencardev/crankshaft/wiki/Getting-started-with-Crankshaft)를 확인하세요.
- - 기본 Crakshaft Openauto 시스템으로부터 PI-SIGHT Openauto 커스터마이징을 적용하고 싶은 경우, [설정 방법](https://vudev.notion.site/Openauto-1872b35c59624c85a099c0787b978a32?pvs=4)을 참고하세요.
+ - 기본 Crakshaft Openauto 시스템으로부터 PI-SIGHT Openauto 커스터마이징을 적용하고 싶은 경우, [설정 방법]([https://vudev.notion.site/Openauto-1872b35c59624c85a099c0787b978a32?pvs=4](https://vudev.notion.site/Openauto-250111-4456ea6262ea80368b0fc7d0a2b41c33?source=copy_link))을 참고하세요.
